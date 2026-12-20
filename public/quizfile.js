@@ -78,7 +78,9 @@ function learnerApp(Q, C) {
     if (!canSpeak) { sayBtns[b].hidden = true; continue; }
     sayBtns[b].onclick = function () {
       var q = Q.questions[+this.getAttribute('data-q')];
-      if (speechSynthesis.speaking) { speechSynthesis.cancel(); return; }
+      var same = speaking === this; speechSynthesis.cancel(); speaking = null;
+      if (same) return; // second press on the same button stops it
+      speaking = this;
       var letters = 'ABCD';
       var text = q.text + '. ' + q.options.map(function (o, k) { return letters[k] + ': ' + o; }).join('. ');
       var fb = $('fb' + this.getAttribute('data-q'));
@@ -86,9 +88,20 @@ function learnerApp(Q, C) {
       var u = new SpeechSynthesisUtterance(text);
       u.lang = Q.lang || 'en';
       u.rate = 0.9;
+      u.onend = function () { speaking = null; };
       speechSynthesis.speak(u);
     };
   }
+  var speaking = null;
+  if (!canSpeak) $('saycode').hidden = true;
+  $('saycode').onclick = function () {
+    speechSynthesis.cancel(); speaking = null;
+    // one character at a time so the learner can write it down or check it
+    var spoken = $('code').textContent.split('').map(function (c) { return c === '-' ? 'dash' : c; }).join(', ');
+    var u = new SpeechSynthesisUtterance('Your code is: ' + spoken);
+    u.lang = 'en'; u.rate = 0.8;
+    speechSynthesis.speak(u);
+  };
 
   function showFeedback() {
     var right = 0, missed = [];
@@ -195,7 +208,7 @@ function buildQuizFile(quiz, codecSrc) {
     '<section id="result" tabindex="-1" aria-labelledby="rh" hidden><h2 id="rh">Your result</h2><p id="score"></p>' +
     '<button type="button" id="retry">Try the missed questions again</button>' +
     '<h3>Send your result to your teacher</h3><p>This short code holds your first-try answers. Send it by text message, WhatsApp, or write it down.</p>' +
-    '<output id="code" class="code"></output><p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" id="copy">Copy code</button><a class="btn" id="sms" href="#">Send as text message</a></p>' +
+    '<output id="code" class="code"></output><p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" id="copy">Copy code</button><button type="button" id="saycode">Read my code aloud</button><a class="btn" id="sms" href="#">Send as text message</a></p>' +
     '<p id="copied" aria-live="polite"></p>' +
     '<h3>Sharing this phone?</h3><p>When you have sent your code, the next learner can start with an empty quiz.</p><button type="button" id="fresh">Start again for a new learner</button></section></main>' +
     '<footer>Made with PassAlong. One file, no internet needed. Nothing is sent unless you send the code.</footer></div>' +
