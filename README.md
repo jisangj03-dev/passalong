@@ -48,7 +48,7 @@ I did not test with a real screen reader, on real low-end phones, or real SMS se
 
 ## Run it yourself
 
-No build tools or libraries. Open `index.html` in a browser, or:
+No libraries, bundler or compiler. Open `index.html` in a browser as it is, or:
 
 ```
 node test_codec.js      # 500 encode/decode round trips plus typo checks
