@@ -30,7 +30,7 @@ var QUIZ_CSS = [
   '#err{color:var(--bad);font-weight:600}',
   '#result{border:2px solid var(--accent);border-radius:.5rem;padding:1rem;margin:1.5rem 0}',
   '.code{display:block;font:700 1.15rem/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:var(--chip);color:#000;padding:.5rem;border-radius:.3rem;margin:.5rem 0}',
-  'html.hc .code{background:#fff}',
+  'html.hc .code{background:#fff}html.big .code{font-size:min(1.15rem,5.2vw)}',
   'footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:2rem;padding-top:.75rem}',
   '@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}'
 ].join('\n');
@@ -189,7 +189,7 @@ function buildQuizFile(quiz, codecSrc) {
     '<div class="tools" role="group" aria-label="Display settings"><button type="button" id="bigger" aria-pressed="false">Larger text</button>' +
     '<button type="button" id="contrast" aria-pressed="false">High contrast</button></div></header>' +
     '<main><noscript><p>Turn on JavaScript to check answers. You can still read the questions.</p></noscript>' +
-    '<form id="f" novalidate><p><label for="nick">Your initials or nickname, so your teacher knows the code is yours (no full name needed)</label><br>' +
+    '<form id="f" novalidate><p><label for="nick">Your initials or nickname in letters A-Z or numbers, so your teacher knows the code is yours (no full name needed)</label><br>' +
     '<input type="text" id="nick" maxlength="10" autocomplete="off"></p>\n' + qs +
     '\n<p id="err" role="alert"></p><button type="submit" class="main">Check my answers</button></form>' +
     '<section id="result" tabindex="-1" aria-labelledby="rh" hidden><h2 id="rh">Your result</h2><p id="score"></p>' +

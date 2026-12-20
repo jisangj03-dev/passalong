@@ -38,6 +38,7 @@ I did not test with a real screen reader, on real low-end phones, or real SMS se
 - Multiple choice only, 2 to 4 options, up to 20 questions per quiz.
 - The code records first-try answers only (that is what the teacher needs to see).
 - Nicknames are up to 10 letters or digits, A-Z and 0-9.
+- The correct answers are inside the quiz file (it is for practice, not marked tests).
 - Read aloud uses the voices installed on the device, so some languages may not be spoken on some phones. The button is hidden if the browser has no speech support.
 - If the teacher adds a phone number, it is written inside the quiz file. The teacher page says so.
 - Progress is saved in the browser. On a shared phone, the learner presses **Start again for a new learner** after sending the code, which clears the answers on that phone.
@@ -51,7 +52,7 @@ No build tools or libraries. Open `index.html` in a browser, or:
 
 ```
 node test_codec.js      # 500 encode/decode round trips plus typo checks
-node build_sample.js    # builds public/ and checks the sample file has no network calls
+node build_sample.js    # builds public/ and checks the sample file links to nothing online and has no fetch/XHR/sendBeacon
 npx wrangler deploy     # optional: publish public/ to Cloudflare Workers
 ```
 
