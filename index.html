@@ -7,7 +7,7 @@
 <title>PassAlong - practice quizzes that work with no signal</title>
 <meta name="description" content="Make a practice quiz that travels as one small file, works offline on any phone browser, and sends results back as a short text-message code.">
 <style>
-:root{--bg:#fbfaf6;--paper:#fff;--ink:#1d1d1b;--muted:#55534d;--line:#d6d2c4;--accent:#1f5f4a;--accent-soft:#e3efe8;--bad:#9b2c1f;--focus:#b35c00}
+:root{--bg:#fbfaf6;--paper:#fff;--ink:#1d1d1b;--muted:#55534d;--line:#767268;--accent:#1f5f4a;--accent-soft:#e3efe8;--bad:#9b2c1f;--focus:#b35c00}
 *{box-sizing:border-box}
 html{font-size:106.25%}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -156,7 +156,7 @@ function renderEditor() {
       h += '<div class="opt"><input type="radio" name="ans' + i + '" id="a' + i + k + '" value="' + k + '" aria-label="Option ' + L[k] + ' is correct" aria-describedby="oh' + i + '">' +
         '<span><label for="o' + i + k + '">Option ' + L[k] + '</label><input type="text" id="o' + i + k + '" data-o="' + k + '" maxlength="120"></span></div>';
     }
-    h += '<div class="field"><label for="qx' + i + '">Explanation shown after checking <small>optional, but it is what makes practice useful offline</small></label><textarea id="qx' + i + '" data-k="explain" rows="2"></textarea></div>' +
+    h += '<div class="field"><label for="qx' + i + '">Explanation shown once the learner gets it right or misses it twice <small>optional, but it is what makes practice useful offline</small></label><textarea id="qx' + i + '" data-k="explain" rows="2"></textarea></div>' +
       '<button type="button" class="quiet" data-del="' + i + '">Remove question ' + (i + 1) + '</button>';
     fs.innerHTML = h; box.appendChild(fs);
     $('qt' + i).value = q.text; $('qx' + i).value = q.explain || '';
@@ -263,6 +263,7 @@ function showResults() {
   $('codes').value.split(/\r?\n/).forEach(function (line, i) {
     if (!line.trim()) return;
     var r = C.decode(q, line.trim());
+    if (r.ok && byName[r.name]) bad.push('Line ' + (i + 1) + ' (' + line.trim() + '): the nickname ' + r.name + ' was already used, so only this newer code is counted. Ask learners to use different nicknames.');
     if (r.ok) byName[r.name] = r; else bad.push('Line ' + (i + 1) + ' (' + line.trim() + '): ' + r.reason + '.');
   });
   var rows = Object.keys(byName).map(function (k) { return byName[k]; });

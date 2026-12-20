@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="description" content="Offline practice quiz made with PassAlong."><title>Comparing fractions - practice</title><style>:root{--bg:#fbfaf6;--ink:#1d1d1b;--muted:#55534d;--line:#c9c5b8;--accent:#1f5f4a;--ok:#1f5f4a;--bad:#9b2c1f;--focus:#b35c00}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="description" content="Offline practice quiz made with PassAlong."><title>Comparing fractions - practice</title><style>:root{--bg:#fbfaf6;--ink:#1d1d1b;--muted:#55534d;--line:#767268;--chip:#ebe8df;--accent:#1f5f4a;--ok:#1f5f4a;--bad:#9b2c1f;--focus:#b35c00}
 html{font-size:112.5%}html.big{font-size:137.5%}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 html.hc{--bg:#000;--ink:#fff;--muted:#e6e6e6;--line:#fff;--accent:#ffd400;--ok:#7dffb0;--bad:#ff9a8a;--focus:#ffd400}
@@ -21,7 +21,7 @@ legend{font-weight:600;padding:0 .25rem}.num{display:block;font-weight:400;color
 .fb{font-weight:600;border-left:4px solid;padding:.25rem .75rem}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb span{display:block;font-weight:400;color:var(--ink)}
 #err{color:var(--bad);font-weight:600}
 #result{border:2px solid var(--accent);border-radius:.5rem;padding:1rem;margin:1.5rem 0}
-.code{display:block;font:700 min(1.25rem,4.6vw)/1.4 ui-monospace,Consolas,monospace;white-space:nowrap;overflow-x:auto;background:var(--line);color:#000;padding:.5rem;border-radius:.3rem;margin:.5rem 0}
+.code{display:block;font:700 1.15rem/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:var(--chip);color:#000;padding:.5rem;border-radius:.3rem;margin:.5rem 0}
 html.hc .code{background:#fff}
 footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:2rem;padding-top:.75rem}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}</style></head><body><a class="skip" href="#q1">Skip to the first question</a><div class="wrap"><header><h1>Comparing fractions - practice</h1><p>Six short questions. Check your answers at the end, read why, and try the missed ones again.</p><p class="note">This quiz works without internet. Your answers stay on this phone until you choose to send your code.</p><div class="tools" role="group" aria-label="Display settings"><button type="button" id="bigger" aria-pressed="false">Larger text</button><button type="button" id="contrast" aria-pressed="false">High contrast</button></div></header><main><noscript><p>Turn on JavaScript to check answers. You can still read the questions.</p></noscript><form id="f" novalidate><p><label for="nick">Your initials or nickname, so your teacher knows the code is yours (no full name needed)</label><br><input type="text" id="nick" maxlength="10" autocomplete="off"></p>
@@ -31,7 +31,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);marg
 <fieldset class="q" tabindex="-1" id="q4"><legend><span class="num">Question 4 of 6</span>A flatbread is cut into 6 equal pieces. Sam eats 2 pieces. What fraction is left?</legend><button type="button" class="say" data-q="3">Read aloud</button><div class="opts"><label><input type="radio" name="q3" value="0"> <span><b>A.</b> 2/6</span></label><label><input type="radio" name="q3" value="1"> <span><b>B.</b> 4/6</span></label><label><input type="radio" name="q3" value="2"> <span><b>C.</b> 6/4</span></label><label><input type="radio" name="q3" value="3"> <span><b>D.</b> 4/2</span></label></div><p class="fb" id="fb3" aria-live="polite" hidden></p></fieldset>
 <fieldset class="q" tabindex="-1" id="q5"><legend><span class="num">Question 5 of 6</span>Simplify 6/9.</legend><button type="button" class="say" data-q="4">Read aloud</button><div class="opts"><label><input type="radio" name="q4" value="0"> <span><b>A.</b> 2/3</span></label><label><input type="radio" name="q4" value="1"> <span><b>B.</b> 3/6</span></label><label><input type="radio" name="q4" value="2"> <span><b>C.</b> 1/3</span></label><label><input type="radio" name="q4" value="3"> <span><b>D.</b> It cannot be simplified</span></label></div><p class="fb" id="fb4" aria-live="polite" hidden></p></fieldset>
 <fieldset class="q" tabindex="-1" id="q6"><legend><span class="num">Question 6 of 6</span>Which fraction is the smallest?</legend><button type="button" class="say" data-q="5">Read aloud</button><div class="opts"><label><input type="radio" name="q5" value="0"> <span><b>A.</b> 1/2</span></label><label><input type="radio" name="q5" value="1"> <span><b>B.</b> 1/4</span></label><label><input type="radio" name="q5" value="2"> <span><b>C.</b> 1/10</span></label><label><input type="radio" name="q5" value="3"> <span><b>D.</b> 1/8</span></label></div><p class="fb" id="fb5" aria-live="polite" hidden></p></fieldset>
-<p id="err" role="alert"></p><button type="submit" class="main">Check my answers</button></form><section id="result" tabindex="-1" aria-labelledby="rh" hidden><h2 id="rh">Your result</h2><p id="score"></p><button type="button" id="retry">Try the missed questions again</button><h3>Send your result to your teacher</h3><p>This short code holds your first-try answers. Send it by text message, WhatsApp, or write it down.</p><output id="code" class="code"></output><p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" id="copy">Copy code</button><a class="btn" id="sms" href="#">Send as text message</a></p><p id="copied" aria-live="polite"></p></section></main><footer>Made with PassAlong. One file, no internet needed. Nothing is sent unless you send the code.</footer></div><script type="application/json" id="quiz">{"title":"Comparing fractions - practice","intro":"Six short questions. Check your answers at the end, read why, and try the missed ones again.","lang":"en","phone":"","questions":[{"text":"Which fraction is bigger: 1/3 or 1/5?","options":["1/3","1/5","They are equal"],"answer":0,"explain":"Both have 1 on top. Thirds cut the whole into fewer pieces than fifths, so each third is bigger: 1/3 > 1/5."},{"text":"Which fraction is equal to 2/4?","options":["1/2","2/8","4/2","3/4"],"answer":0,"explain":"Divide the top and the bottom by 2: 2 ÷ 2 = 1 and 4 ÷ 2 = 2, so 2/4 = 1/2."},{"text":"Which is bigger: 3/8 or 1/2?","options":["3/8","1/2","They are equal"],"answer":1,"explain":"1/2 is the same as 4/8. Four eighths is more than three eighths, so 1/2 is bigger."},{"text":"A flatbread is cut into 6 equal pieces. Sam eats 2 pieces. What fraction is left?","options":["2/6","4/6","6/4","4/2"],"answer":1,"explain":"6 - 2 = 4 pieces are left out of 6, so 4/6 is left (the same as 2/3)."},{"text":"Simplify 6/9.","options":["2/3","3/6","1/3","It cannot be simplified"],"answer":0,"explain":"6 and 9 can both be divided by 3: 6 ÷ 3 = 2 and 9 ÷ 3 = 3, so 6/9 = 2/3."},{"text":"Which fraction is the smallest?","options":["1/2","1/4","1/10","1/8"],"answer":2,"explain":"All have 1 on top. The more pieces the whole is cut into, the smaller each piece, so 1/10 is the smallest."}]}</script><script>function PassAlongCodec() {
+<p id="err" role="alert"></p><button type="submit" class="main">Check my answers</button></form><section id="result" tabindex="-1" aria-labelledby="rh" hidden><h2 id="rh">Your result</h2><p id="score"></p><button type="button" id="retry">Try the missed questions again</button><h3>Send your result to your teacher</h3><p>This short code holds your first-try answers. Send it by text message, WhatsApp, or write it down.</p><output id="code" class="code"></output><p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" id="copy">Copy code</button><a class="btn" id="sms" href="#">Send as text message</a></p><p id="copied" aria-live="polite"></p><h3>Sharing this phone?</h3><p>When you have sent your code, the next learner can start with an empty quiz.</p><button type="button" id="fresh">Start again for a new learner</button></section></main><footer>Made with PassAlong. One file, no internet needed. Nothing is sent unless you send the code.</footer></div><script type="application/json" id="quiz">{"title":"Comparing fractions - practice","intro":"Six short questions. Check your answers at the end, read why, and try the missed ones again.","lang":"en","phone":"","questions":[{"text":"Which fraction is bigger: 1/3 or 1/5?","options":["1/3","1/5","They are equal"],"answer":0,"explain":"Both have 1 on top. Thirds cut the whole into fewer pieces than fifths, so each third is bigger: 1/3 > 1/5."},{"text":"Which fraction is equal to 2/4?","options":["1/2","2/8","4/2","3/4"],"answer":0,"explain":"Divide the top and the bottom by 2: 2 ÷ 2 = 1 and 4 ÷ 2 = 2, so 2/4 = 1/2."},{"text":"Which is bigger: 3/8 or 1/2?","options":["3/8","1/2","They are equal"],"answer":1,"explain":"1/2 is the same as 4/8. Four eighths is more than three eighths, so 1/2 is bigger."},{"text":"A flatbread is cut into 6 equal pieces. Sam eats 2 pieces. What fraction is left?","options":["2/6","4/6","6/4","4/2"],"answer":1,"explain":"6 - 2 = 4 pieces are left out of 6, so 4/6 is left (the same as 2/3)."},{"text":"Simplify 6/9.","options":["2/3","3/6","1/3","It cannot be simplified"],"answer":0,"explain":"6 and 9 can both be divided by 3: 6 ÷ 3 = 2 and 9 ÷ 3 = 3, so 6/9 = 2/3."},{"text":"Which fraction is the smallest?","options":["1/2","1/4","1/10","1/8"],"answer":2,"explain":"All have 1 on top. The more pieces the whole is cut into, the smaller each piece, so 1/10 is the smallest."}]}</script><script>function PassAlongCodec() {
   var ALPHA = '0123456789ABCDEFGHJKMNPQRSTVWXYZ'; // Crockford base32: no I, L, O, U
 
   function hash(str) { // FNV-1a 32-bit
@@ -103,8 +103,8 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);marg
 function learnerApp(Q, C) {
   var KEY = 'passalong-' + C.quizId(Q);
   var n = Q.questions.length;
-  var st = { nick: '', current: [], first: null, checked: false, big: false, hc: false };
-  try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) st = saved; } catch (e) {}
+  var st = { nick: '', current: [], first: null, misses: [], checked: false, big: false, hc: false };
+  try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) for (var sk in saved) st[sk] = saved[sk]; } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
   var $ = function (id) { return document.getElementById(id); };
   var root = document.documentElement;
@@ -145,6 +145,8 @@ function learnerApp(Q, C) {
       if (speechSynthesis.speaking) { speechSynthesis.cancel(); return; }
       var letters = 'ABCD';
       var text = q.text + '. ' + q.options.map(function (o, k) { return letters[k] + ': ' + o; }).join('. ');
+      var fb = $('fb' + this.getAttribute('data-q'));
+      if (!fb.hidden) text += '. ' + fb.textContent;
       var u = new SpeechSynthesisUtterance(text);
       u.lang = Q.lang || 'en';
       u.rate = 0.9;
@@ -153,20 +155,23 @@ function learnerApp(Q, C) {
   }
 
   function showFeedback() {
-    var right = 0;
+    var right = 0, missed = [];
     for (var i = 0; i < n; i++) {
       var q = Q.questions[i], fb = $('fb' + i), ok = st.current[i] === q.answer;
       if (ok) right++;
       fb.hidden = false;
       fb.className = 'fb ' + (ok ? 'ok' : 'bad');
       fb.innerHTML = '';
-      fb.appendChild(document.createTextNode(ok ? 'Correct.' : 'Not yet. The answer is: ' + q.options[q.answer] + '.'));
-      if (q.explain) { var s = document.createElement('span'); s.textContent = q.explain; fb.appendChild(s); }
+      var reveal = ok || (st.misses[i] || 0) >= 2; // answer and explanation only after a second miss
+      fb.appendChild(document.createTextNode(ok ? 'Correct.' : reveal ? 'Not yet. The answer is: ' + q.options[q.answer] + '.' : 'Not yet. Look again and try this one once more.'));
+      if (q.explain && reveal) { var s = document.createElement('span'); s.textContent = ' ' + q.explain; fb.appendChild(s); }
+      if (!ok) missed.push(i + 1);
       var r = radios(i);
       for (var k = 0; k < r.length; k++) r[k].disabled = ok;
     }
     var firstRight = st.first.filter(function (a, i) { return a === Q.questions[i].answer; }).length;
-    $('score').textContent = 'Now: ' + right + ' of ' + n + ' correct. First try: ' + firstRight + ' of ' + n + '.';
+    $('score').textContent = 'First try: ' + firstRight + ' of ' + n + ' correct. Now: ' + right + ' of ' + n + '.' +
+      (missed.length ? ' Try again: question' + (missed.length > 1 ? 's ' : ' ') + missed.join(', ') + '.' : '');
     $('retry').hidden = right === n;
     var code = C.encode(Q, st.nick, st.first);
     $('code').textContent = code;
@@ -187,6 +192,7 @@ function learnerApp(Q, C) {
     }
     err.textContent = '';
     if (!st.first) st.first = st.current.slice(); // the teacher sees first-try answers
+    for (var m = 0; m < n; m++) if (st.current[m] !== Q.questions[m].answer) st.misses[m] = (st.misses[m] || 0) + 1;
     st.checked = true; save();
     showFeedback();
     $('result').focus();
@@ -216,6 +222,12 @@ function learnerApp(Q, C) {
       try { document.execCommand('copy'); done(); } catch (e) { msg.textContent = 'Could not copy. Please write the code down.'; }
       document.body.removeChild(t);
     }
+  };
+
+  $('fresh').onclick = function () {
+    if (!confirm('Start again for a new learner? The answers on this phone will be cleared.')) return;
+    try { localStorage.setItem(KEY, JSON.stringify({ big: st.big, hc: st.hc })); } catch (e) {}
+    location.reload();
   };
 
   applyView();

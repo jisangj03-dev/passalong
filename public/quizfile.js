@@ -7,7 +7,7 @@ function esc(s) {
 }
 
 var QUIZ_CSS = [
-  ':root{--bg:#fbfaf6;--ink:#1d1d1b;--muted:#55534d;--line:#c9c5b8;--accent:#1f5f4a;--ok:#1f5f4a;--bad:#9b2c1f;--focus:#b35c00}',
+  ':root{--bg:#fbfaf6;--ink:#1d1d1b;--muted:#55534d;--line:#767268;--chip:#ebe8df;--accent:#1f5f4a;--ok:#1f5f4a;--bad:#9b2c1f;--focus:#b35c00}',
   'html{font-size:112.5%}html.big{font-size:137.5%}',
   'body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}',
   'html.hc{--bg:#000;--ink:#fff;--muted:#e6e6e6;--line:#fff;--accent:#ffd400;--ok:#7dffb0;--bad:#ff9a8a;--focus:#ffd400}',
@@ -29,7 +29,7 @@ var QUIZ_CSS = [
   '.fb{font-weight:600;border-left:4px solid;padding:.25rem .75rem}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb span{display:block;font-weight:400;color:var(--ink)}',
   '#err{color:var(--bad);font-weight:600}',
   '#result{border:2px solid var(--accent);border-radius:.5rem;padding:1rem;margin:1.5rem 0}',
-  '.code{display:block;font:700 min(1.25rem,4.6vw)/1.4 ui-monospace,Consolas,monospace;white-space:nowrap;overflow-x:auto;background:var(--line);color:#000;padding:.5rem;border-radius:.3rem;margin:.5rem 0}',
+  '.code{display:block;font:700 1.15rem/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:var(--chip);color:#000;padding:.5rem;border-radius:.3rem;margin:.5rem 0}',
   'html.hc .code{background:#fff}',
   'footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:2rem;padding-top:.75rem}',
   '@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}'
@@ -39,8 +39,8 @@ var QUIZ_CSS = [
 function learnerApp(Q, C) {
   var KEY = 'passalong-' + C.quizId(Q);
   var n = Q.questions.length;
-  var st = { nick: '', current: [], first: null, checked: false, big: false, hc: false };
-  try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) st = saved; } catch (e) {}
+  var st = { nick: '', current: [], first: null, misses: [], checked: false, big: false, hc: false };
+  try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) for (var sk in saved) st[sk] = saved[sk]; } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
   var $ = function (id) { return document.getElementById(id); };
   var root = document.documentElement;
@@ -81,6 +81,8 @@ function learnerApp(Q, C) {
       if (speechSynthesis.speaking) { speechSynthesis.cancel(); return; }
       var letters = 'ABCD';
       var text = q.text + '. ' + q.options.map(function (o, k) { return letters[k] + ': ' + o; }).join('. ');
+      var fb = $('fb' + this.getAttribute('data-q'));
+      if (!fb.hidden) text += '. ' + fb.textContent;
       var u = new SpeechSynthesisUtterance(text);
       u.lang = Q.lang || 'en';
       u.rate = 0.9;
@@ -89,20 +91,23 @@ function learnerApp(Q, C) {
   }
 
   function showFeedback() {
-    var right = 0;
+    var right = 0, missed = [];
     for (var i = 0; i < n; i++) {
       var q = Q.questions[i], fb = $('fb' + i), ok = st.current[i] === q.answer;
       if (ok) right++;
       fb.hidden = false;
       fb.className = 'fb ' + (ok ? 'ok' : 'bad');
       fb.innerHTML = '';
-      fb.appendChild(document.createTextNode(ok ? 'Correct.' : 'Not yet. The answer is: ' + q.options[q.answer] + '.'));
-      if (q.explain) { var s = document.createElement('span'); s.textContent = q.explain; fb.appendChild(s); }
+      var reveal = ok || (st.misses[i] || 0) >= 2; // answer and explanation only after a second miss
+      fb.appendChild(document.createTextNode(ok ? 'Correct.' : reveal ? 'Not yet. The answer is: ' + q.options[q.answer] + '.' : 'Not yet. Look again and try this one once more.'));
+      if (q.explain && reveal) { var s = document.createElement('span'); s.textContent = ' ' + q.explain; fb.appendChild(s); }
+      if (!ok) missed.push(i + 1);
       var r = radios(i);
       for (var k = 0; k < r.length; k++) r[k].disabled = ok;
     }
     var firstRight = st.first.filter(function (a, i) { return a === Q.questions[i].answer; }).length;
-    $('score').textContent = 'Now: ' + right + ' of ' + n + ' correct. First try: ' + firstRight + ' of ' + n + '.';
+    $('score').textContent = 'First try: ' + firstRight + ' of ' + n + ' correct. Now: ' + right + ' of ' + n + '.' +
+      (missed.length ? ' Try again: question' + (missed.length > 1 ? 's ' : ' ') + missed.join(', ') + '.' : '');
     $('retry').hidden = right === n;
     var code = C.encode(Q, st.nick, st.first);
     $('code').textContent = code;
@@ -123,6 +128,7 @@ function learnerApp(Q, C) {
     }
     err.textContent = '';
     if (!st.first) st.first = st.current.slice(); // the teacher sees first-try answers
+    for (var m = 0; m < n; m++) if (st.current[m] !== Q.questions[m].answer) st.misses[m] = (st.misses[m] || 0) + 1;
     st.checked = true; save();
     showFeedback();
     $('result').focus();
@@ -152,6 +158,12 @@ function learnerApp(Q, C) {
       try { document.execCommand('copy'); done(); } catch (e) { msg.textContent = 'Could not copy. Please write the code down.'; }
       document.body.removeChild(t);
     }
+  };
+
+  $('fresh').onclick = function () {
+    if (!confirm('Start again for a new learner? The answers on this phone will be cleared.')) return;
+    try { localStorage.setItem(KEY, JSON.stringify({ big: st.big, hc: st.hc })); } catch (e) {}
+    location.reload();
   };
 
   applyView();
@@ -184,7 +196,8 @@ function buildQuizFile(quiz, codecSrc) {
     '<button type="button" id="retry">Try the missed questions again</button>' +
     '<h3>Send your result to your teacher</h3><p>This short code holds your first-try answers. Send it by text message, WhatsApp, or write it down.</p>' +
     '<output id="code" class="code"></output><p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" id="copy">Copy code</button><a class="btn" id="sms" href="#">Send as text message</a></p>' +
-    '<p id="copied" aria-live="polite"></p></section></main>' +
+    '<p id="copied" aria-live="polite"></p>' +
+    '<h3>Sharing this phone?</h3><p>When you have sent your code, the next learner can start with an empty quiz.</p><button type="button" id="fresh">Start again for a new learner</button></section></main>' +
     '<footer>Made with PassAlong. One file, no internet needed. Nothing is sent unless you send the code.</footer></div>' +
     '<script type="application/json" id="quiz">' + json + '</script>' +
     '<script>' + codecSrc + '\n' + learnerApp.toString() + '\nlearnerApp(JSON.parse(document.getElementById("quiz").textContent), PassAlongCodec());</script>' +
