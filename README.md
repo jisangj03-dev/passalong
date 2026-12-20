@@ -2,7 +2,7 @@
 
 **Practice quizzes that work with no internet, and results that come back as one short text message.**
 
-A teacher writes a quiz and gets one small HTML file (about 18 KB for 6 questions). It is an ordinary file, so it can be sent the way any file is sent, such as a messaging app, Bluetooth, a USB stick or email. The learner opens it in a phone browser and practises fully offline: after pressing **Check my answers** each question is marked in words, a missed question gets another try, and the answer with a worked explanation appears once the learner gets it right or misses it twice. At the end the learner gets a short code like `PA-75NG-AMINA-0400-5A` and texts it back. The teacher pastes the codes in and sees which question to reteach first.
+A teacher writes a quiz and gets one small HTML file (about 19 KB for 6 questions). It is an ordinary file, so it can be sent the way any file is sent, such as a messaging app, Bluetooth, a USB stick or email. The learner opens it in a phone browser and practises fully offline: after pressing **Check my answers** each question is marked in words, a missed question gets another try, and the answer with a worked explanation appears once the learner gets it right or misses it twice. At the end the learner gets a short code like `PA-75NG-AMINA-0400-5A` and texts it back. The teacher pastes the codes in and sees which question to reteach first.
 
 - Live teacher page: https://passalong.musunsai.workers.dev
 - Sample learner quiz: https://passalong.musunsai.workers.dev/sample-quiz.html (open it, then turn off Wi-Fi and data: it keeps working)
@@ -52,7 +52,7 @@ No build tools or libraries. Open `index.html` in a browser, or:
 
 ```
 node test_codec.js      # 500 encode/decode round trips plus typo checks
-node build_sample.js    # builds public/ and checks the sample file links to nothing online and has no fetch/XHR/sendBeacon
+node build_sample.js    # builds public/ and checks the sample file has no http(s) src/href and no fetch/XHR/sendBeacon
 npx wrangler deploy     # optional: publish public/ to Cloudflare Workers
 ```
 
