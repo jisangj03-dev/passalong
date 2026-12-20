@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="description" content="Offline practice quiz made with PassAlong."><title>Comparing fractions - practice</title><style>:root{--bg:#fbfaf6;--ink:#1d1d1b;--muted:#55534d;--line:#c9c5b8;--accent:#1f5f4a;--ok:#1f5f4a;--bad:#9b2c1f;--focus:#b35c00}
+html{font-size:112.5%}html.big{font-size:137.5%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html.hc{--bg:#000;--ink:#fff;--muted:#e6e6e6;--line:#fff;--accent:#ffd400;--ok:#7dffb0;--bad:#ff9a8a;--focus:#ffd400}
+.wrap{max-width:38rem;margin:0 auto;padding:1rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem;z-index:2}
+h1{font-size:1.5rem;line-height:1.25;margin:.5rem 0}p{margin:.5rem 0}
+.note{color:var(--muted)}
+.tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.75rem 0}
+button,.btn{font:inherit;min-height:2.75rem;padding:.4rem .9rem;border:2px solid var(--accent);border-radius:.4rem;background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.main{background:var(--accent);color:var(--bg);font-weight:600}
+button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+input[type=text]{font:inherit;padding:.5rem;border:2px solid var(--line);border-radius:.4rem;width:100%;max-width:16rem;box-sizing:border-box;background:var(--bg);color:var(--ink)}
+fieldset{border:2px solid var(--line);border-radius:.5rem;margin:1.25rem 0;padding:.75rem 1rem 1rem}
+legend{font-weight:600;padding:0 .25rem}.num{display:block;font-weight:400;color:var(--muted);font-size:.9rem}
+.opts label{display:flex;gap:.6rem;align-items:center;min-height:2.75rem;padding:.35rem .5rem;margin:.35rem 0;border:1px solid var(--line);border-radius:.4rem;cursor:pointer}
+.opts input{width:1.3rem;height:1.3rem;flex:none;accent-color:var(--accent)}
+.say{margin:.25rem 0 .25rem;font-size:.9rem;min-height:2.5rem}
+.fb{font-weight:600;border-left:4px solid;padding:.25rem .75rem}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb span{display:block;font-weight:400;color:var(--ink)}
+#err{color:var(--bad);font-weight:600}
+#result{border:2px solid var(--accent);border-radius:.5rem;padding:1rem;margin:1.5rem 0}
+.code{display:block;font:700 min(1.25rem,4.6vw)/1.4 ui-monospace,Consolas,monospace;white-space:nowrap;overflow-x:auto;background:var(--line);color:#000;padding:.5rem;border-radius:.3rem;margin:.5rem 0}
+html.hc .code{background:#fff}
+footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:2rem;padding-top:.75rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}</style></head><body><a class="skip" href="#q1">Skip to the first question</a><div class="wrap"><header><h1>Comparing fractions - practice</h1><p>Six short questions. Check your answers at the end, read why, and try the missed ones again.</p><p class="note">This quiz works without internet. Your answers stay on this phone until you choose to send your code.</p><div class="tools" role="group" aria-label="Display settings"><button type="button" id="bigger" aria-pressed="false">Larger text</button><button type="button" id="contrast" aria-pressed="false">High contrast</button></div></header><main><noscript><p>Turn on JavaScript to check answers. You can still read the questions.</p></noscript><form id="f" novalidate><p><label for="nick">Your initials or nickname, so your teacher knows the code is yours (no full name needed)</label><br><input type="text" id="nick" maxlength="10" autocomplete="off"></p>
+<fieldset class="q" tabindex="-1" id="q1"><legend><span class="num">Question 1 of 6</span>Which fraction is bigger: 1/3 or 1/5?</legend><button type="button" class="say" data-q="0">Read aloud</button><div class="opts"><label><input type="radio" name="q0" value="0"> <span><b>A.</b> 1/3</span></label><label><input type="radio" name="q0" value="1"> <span><b>B.</b> 1/5</span></label><label><input type="radio" name="q0" value="2"> <span><b>C.</b> They are equal</span></label></div><p class="fb" id="fb0" aria-live="polite" hidden></p></fieldset>
+<fieldset class="q" tabindex="-1" id="q2"><legend><span class="num">Question 2 of 6</span>Which fraction is equal to 2/4?</legend><button type="button" class="say" data-q="1">Read aloud</button><div class="opts"><label><input type="radio" name="q1" value="0"> <span><b>A.</b> 1/2</span></label><label><input type="radio" name="q1" value="1"> <span><b>B.</b> 2/8</span></label><label><input type="radio" name="q1" value="2"> <span><b>C.</b> 4/2</span></label><label><input type="radio" name="q1" value="3"> <span><b>D.</b> 3/4</span></label></div><p class="fb" id="fb1" aria-live="polite" hidden></p></fieldset>
+<fieldset class="q" tabindex="-1" id="q3"><legend><span class="num">Question 3 of 6</span>Which is bigger: 3/8 or 1/2?</legend><button type="button" class="say" data-q="2">Read aloud</button><div class="opts"><label><input type="radio" name="q2" value="0"> <span><b>A.</b> 3/8</span></label><label><input type="radio" name="q2" value="1"> <span><b>B.</b> 1/2</span></label><label><input type="radio" name="q2" value="2"> <span><b>C.</b> They are equal</span></label></div><p class="fb" id="fb2" aria-live="polite" hidden></p></fieldset>
+<fieldset class="q" tabindex="-1" id="q4"><legend><span class="num">Question 4 of 6</span>A flatbread is cut into 6 equal pieces. Sam eats 2 pieces. What fraction is left?</legend><button type="button" class="say" data-q="3">Read aloud</button><div class="opts"><label><input type="radio" name="q3" value="0"> <span><b>A.</b> 2/6</span></label><label><input type="radio" name="q3" value="1"> <span><b>B.</b> 4/6</span></label><label><input type="radio" name="q3" value="2"> <span><b>C.</b> 6/4</span></label><label><input type="radio" name="q3" value="3"> <span><b>D.</b> 4/2</span></label></div><p class="fb" id="fb3" aria-live="polite" hidden></p></fieldset>
+<fieldset class="q" tabindex="-1" id="q5"><legend><span class="num">Question 5 of 6</span>Simplify 6/9.</legend><button type="button" class="say" data-q="4">Read aloud</button><div class="opts"><label><input type="radio" name="q4" value="0"> <span><b>A.</b> 2/3</span></label><label><input type="radio" name="q4" value="1"> <span><b>B.</b> 3/6</span></label><label><input type="radio" name="q4" value="2"> <span><b>C.</b> 1/3</span></label><label><input type="radio" name="q4" value="3"> <span><b>D.</b> It cannot be simplified</span></label></div><p class="fb" id="fb4" aria-live="polite" hidden></p></fieldset>
+<fieldset class="q" tabindex="-1" id="q6"><legend><span class="num">Question 6 of 6</span>Which fraction is the smallest?</legend><button type="button" class="say" data-q="5">Read aloud</button><div class="opts"><label><input type="radio" name="q5" value="0"> <span><b>A.</b> 1/2</span></label><label><input type="radio" name="q5" value="1"> <span><b>B.</b> 1/4</span></label><label><input type="radio" name="q5" value="2"> <span><b>C.</b> 1/10</span></label><label><input type="radio" name="q5" value="3"> <span><b>D.</b> 1/8</span></label></div><p class="fb" id="fb5" aria-live="polite" hidden></p></fieldset>
+<p id="err" role="alert"></p><button type="submit" class="main">Check my answers</button></form><section id="result" tabindex="-1" aria-labelledby="rh" hidden><h2 id="rh">Your result</h2><p id="score"></p><button type="button" id="retry">Try the missed questions again</button><h3>Send your result to your teacher</h3><p>This short code holds your first-try answers. Send it by text message, WhatsApp, or write it down.</p><output id="code" class="code"></output><p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" id="copy">Copy code</button><a class="btn" id="sms" href="#">Send as text message</a></p><p id="copied" aria-live="polite"></p></section></main><footer>Made with PassAlong. One file, no internet needed. Nothing is sent unless you send the code.</footer></div><script type="application/json" id="quiz">{"title":"Comparing fractions - practice","intro":"Six short questions. Check your answers at the end, read why, and try the missed ones again.","lang":"en","phone":"","questions":[{"text":"Which fraction is bigger: 1/3 or 1/5?","options":["1/3","1/5","They are equal"],"answer":0,"explain":"Both have 1 on top. Thirds cut the whole into fewer pieces than fifths, so each third is bigger: 1/3 > 1/5."},{"text":"Which fraction is equal to 2/4?","options":["1/2","2/8","4/2","3/4"],"answer":0,"explain":"Divide the top and the bottom by 2: 2 ÷ 2 = 1 and 4 ÷ 2 = 2, so 2/4 = 1/2."},{"text":"Which is bigger: 3/8 or 1/2?","options":["3/8","1/2","They are equal"],"answer":1,"explain":"1/2 is the same as 4/8. Four eighths is more than three eighths, so 1/2 is bigger."},{"text":"A flatbread is cut into 6 equal pieces. Sam eats 2 pieces. What fraction is left?","options":["2/6","4/6","6/4","4/2"],"answer":1,"explain":"6 - 2 = 4 pieces are left out of 6, so 4/6 is left (the same as 2/3)."},{"text":"Simplify 6/9.","options":["2/3","3/6","1/3","It cannot be simplified"],"answer":0,"explain":"6 and 9 can both be divided by 3: 6 ÷ 3 = 2 and 9 ÷ 3 = 3, so 6/9 = 2/3."},{"text":"Which fraction is the smallest?","options":["1/2","1/4","1/10","1/8"],"answer":2,"explain":"All have 1 on top. The more pieces the whole is cut into, the smaller each piece, so 1/10 is the smallest."}]}</script><script>function PassAlongCodec() {
+  var ALPHA = '0123456789ABCDEFGHJKMNPQRSTVWXYZ'; // Crockford base32: no I, L, O, U
+
+  function hash(str) { // FNV-1a 32-bit
+    var h = 0x811c9dc5;
+    for (var i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 0x01000193) >>> 0;
+    }
+    return h >>> 0;
+  }
+  function b32(n, len) {
+    var s = '';
+    for (var i = 0; i < len; i++) { s = ALPHA[n % 32] + s; n = Math.floor(n / 32); }
+    return s;
+  }
+  function quizId(quiz) {
+    var key = quiz.questions.map(function (q) {
+      return q.text + '|' + q.options.join('|') + '|' + q.answer;
+    }).join('#');
+    return b32(hash(quiz.title + '#' + key), 4);
+  }
+  function cleanName(name) {
+    return String(name || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 10) || 'ANON';
+  }
+  // answers: array of option indexes 0..3, one per question (max 20)
+  function packAnswers(answers) {
+    var s = '';
+    for (var i = 0; i < answers.length; i += 5) { // 5 answers = 10 bits = 2 chars
+      var v = 0;
+      for (var j = 0; j < 5; j++) v = v * 4 + (answers[i + j] || 0);
+      s += b32(v, 2);
+    }
+    return s;
+  }
+  function unpackAnswers(s, count) {
+    var out = [];
+    for (var i = 0; i < s.length; i += 2) {
+      var v = ALPHA.indexOf(s[i]) * 32 + ALPHA.indexOf(s[i + 1]);
+      var chunk = [];
+      for (var j = 0; j < 5; j++) { chunk.unshift(v % 4); v = Math.floor(v / 4); }
+      out = out.concat(chunk);
+    }
+    return out.slice(0, count);
+  }
+  function check(body) { return b32(hash(body) % 1024, 2); }
+
+  function encode(quiz, name, answers) {
+    var body = quizId(quiz) + '-' + cleanName(name) + '-' + packAnswers(answers);
+    return 'PA-' + body + '-' + check(body);
+  }
+  function normalize(code) {
+    return String(code).toUpperCase().replace(/\s+/g, '')
+      .replace(/O/g, '0').replace(/[IL]/g, '1');
+  }
+  // Returns {ok:true, name, answers} or {ok:false, reason}
+  function decode(quiz, raw) {
+    var n = quiz.questions.length;
+    var m = String(raw).toUpperCase().replace(/\s+/g, '').match(/^PA-([0-9A-Z]{4})-([A-Z0-9]{1,10})-([0-9A-Z]+)-([0-9A-Z]{2})$/);
+    if (!m) return { ok: false, reason: 'Not a PassAlong code' };
+    // Fix common look-alike typos in the base32 parts only (names may contain O, I, L).
+    var id = normalize(m[1]), ans = normalize(m[3]), ck = normalize(m[4]), name = m[2];
+    if (id !== quizId(quiz)) return { ok: false, reason: 'Code is for a different quiz' };
+    if (ans.length !== Math.ceil(n / 5) * 2) return { ok: false, reason: 'Wrong length for this quiz' };
+    if (check(id + '-' + name + '-' + ans) !== ck) return { ok: false, reason: 'Typo check failed - ask the learner to resend' };
+    return { ok: true, name: name, answers: unpackAnswers(ans, n) };
+  }
+  return { encode: encode, decode: decode, quizId: quizId, cleanName: cleanName };
+}
+function learnerApp(Q, C) {
+  var KEY = 'passalong-' + C.quizId(Q);
+  var n = Q.questions.length;
+  var st = { nick: '', current: [], first: null, checked: false, big: false, hc: false };
+  try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) st = saved; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  var $ = function (id) { return document.getElementById(id); };
+  var root = document.documentElement;
+
+  function applyView() {
+    root.classList.toggle('big', st.big); root.classList.toggle('hc', st.hc);
+    $('bigger').setAttribute('aria-pressed', String(st.big));
+    $('contrast').setAttribute('aria-pressed', String(st.hc));
+  }
+  $('bigger').onclick = function () { st.big = !st.big; applyView(); save(); };
+  $('contrast').onclick = function () { st.hc = !st.hc; applyView(); save(); };
+
+  var nick = $('nick');
+  nick.value = st.nick || '';
+  nick.oninput = function () { st.nick = nick.value; save(); };
+
+  function radios(i) { return document.querySelectorAll('input[name=q' + i + ']'); }
+  function chosen(i) {
+    var r = radios(i);
+    for (var k = 0; k < r.length; k++) if (r[k].checked) return k;
+    return null;
+  }
+  for (var i = 0; i < n; i++) (function (i) {
+    var r = radios(i);
+    for (var k = 0; k < r.length; k++) {
+      if (st.current[i] === k) r[k].checked = true;
+      r[k].onchange = function () { st.current[i] = chosen(i); save(); };
+    }
+  })(i);
+
+  // Read aloud: uses the phone's own offline voices when it has them.
+  var canSpeak = 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+  var sayBtns = document.querySelectorAll('.say');
+  for (var b = 0; b < sayBtns.length; b++) {
+    if (!canSpeak) { sayBtns[b].hidden = true; continue; }
+    sayBtns[b].onclick = function () {
+      var q = Q.questions[+this.getAttribute('data-q')];
+      if (speechSynthesis.speaking) { speechSynthesis.cancel(); return; }
+      var letters = 'ABCD';
+      var text = q.text + '. ' + q.options.map(function (o, k) { return letters[k] + ': ' + o; }).join('. ');
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = Q.lang || 'en';
+      u.rate = 0.9;
+      speechSynthesis.speak(u);
+    };
+  }
+
+  function showFeedback() {
+    var right = 0;
+    for (var i = 0; i < n; i++) {
+      var q = Q.questions[i], fb = $('fb' + i), ok = st.current[i] === q.answer;
+      if (ok) right++;
+      fb.hidden = false;
+      fb.className = 'fb ' + (ok ? 'ok' : 'bad');
+      fb.innerHTML = '';
+      fb.appendChild(document.createTextNode(ok ? 'Correct.' : 'Not yet. The answer is: ' + q.options[q.answer] + '.'));
+      if (q.explain) { var s = document.createElement('span'); s.textContent = q.explain; fb.appendChild(s); }
+      var r = radios(i);
+      for (var k = 0; k < r.length; k++) r[k].disabled = ok;
+    }
+    var firstRight = st.first.filter(function (a, i) { return a === Q.questions[i].answer; }).length;
+    $('score').textContent = 'Now: ' + right + ' of ' + n + ' correct. First try: ' + firstRight + ' of ' + n + '.';
+    $('retry').hidden = right === n;
+    var code = C.encode(Q, st.nick, st.first);
+    $('code').textContent = code;
+    var sms = $('sms');
+    sms.href = 'sms:' + (Q.phone || '') + '?body=' + encodeURIComponent(code);
+    $('result').hidden = false;
+  }
+
+  $('f').onsubmit = function (e) {
+    e.preventDefault();
+    var missing = [];
+    for (var i = 0; i < n; i++) if (st.current[i] == null) missing.push(i + 1);
+    var err = $('err');
+    if (missing.length) {
+      err.textContent = 'Please answer question' + (missing.length > 1 ? 's ' : ' ') + missing.join(', ') + ' first.';
+      document.querySelector('input[name=q' + (missing[0] - 1) + ']').focus();
+      return;
+    }
+    err.textContent = '';
+    if (!st.first) st.first = st.current.slice(); // the teacher sees first-try answers
+    st.checked = true; save();
+    showFeedback();
+    $('result').focus();
+  };
+
+  $('retry').onclick = function () {
+    for (var i = 0; i < n; i++) {
+      if (st.current[i] !== Q.questions[i].answer) {
+        st.current[i] = null;
+        var r = radios(i);
+        for (var k = 0; k < r.length; k++) { r[k].checked = false; r[k].disabled = false; }
+        $('fb' + i).hidden = true;
+      }
+    }
+    save();
+    $('result').hidden = true;
+    for (var j = 0; j < n; j++) if (st.current[j] == null) { radios(j)[0].focus(); break; }
+  };
+
+  $('copy').onclick = function () {
+    var code = $('code').textContent, msg = $('copied');
+    function done() { msg.textContent = 'Copied. Paste it into a message to your teacher.'; }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(code).then(done, function () { msg.textContent = 'Could not copy. Please write the code down.'; });
+    } else {
+      var t = document.createElement('textarea'); t.value = code; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); done(); } catch (e) { msg.textContent = 'Could not copy. Please write the code down.'; }
+      document.body.removeChild(t);
+    }
+  };
+
+  applyView();
+  if (st.checked && st.first) showFeedback();
+}
+learnerApp(JSON.parse(document.getElementById("quiz").textContent), PassAlongCodec());</script></body></html>

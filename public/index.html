@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>PassAlong - practice quizzes that work with no signal</title>
+<meta name="description" content="Make a practice quiz that travels as one small file, works offline on any phone browser, and sends results back as a short text-message code.">
+<style>
+:root{--bg:#fbfaf6;--paper:#fff;--ink:#1d1d1b;--muted:#55534d;--line:#d6d2c4;--accent:#1f5f4a;--accent-soft:#e3efe8;--bad:#9b2c1f;--focus:#b35c00}
+*{box-sizing:border-box}
+html{font-size:106.25%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:52rem;margin:0 auto;padding:0 1rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem;z-index:2}
+header.top{border-bottom:1px solid var(--line);padding:1.75rem 0 1.25rem}
+.mark{font-weight:800;font-size:1.05rem;letter-spacing:.01em;color:var(--accent)}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.15;margin:.4rem 0 .6rem;max-width:30ch}
+.lede{font-size:1.08rem;max-width:58ch;margin:0}
+h2{font-size:1.3rem;margin:0 0 .25rem}
+h2 .n{display:inline-block;min-width:1.7rem;color:var(--accent)}
+h3{font-size:1.05rem;margin:1.25rem 0 .25rem}
+section.step{padding:1.75rem 0;border-bottom:1px solid var(--line)}
+.hint{color:var(--muted);margin:.25rem 0 .75rem;max-width:62ch}
+.tour{background:var(--accent-soft);border-radius:.5rem;padding:1rem 1.1rem;margin:1.25rem 0 0}
+.tour h2{font-size:1.05rem}
+.tour ol{margin:.5rem 0 0;padding-left:1.25rem}.tour li{margin:.35rem 0}
+a{color:var(--accent)}
+label{font-weight:600}
+input[type=text],input[type=tel],textarea,select{font:inherit;padding:.5rem .6rem;border:2px solid var(--line);border-radius:.4rem;background:var(--paper);color:var(--ink);width:100%}
+textarea{min-height:4.5rem;resize:vertical}
+.row{display:grid;gap:.75rem;grid-template-columns:1fr 1fr}
+@media (max-width:40rem){.row{grid-template-columns:1fr}}
+.field{margin:.6rem 0}
+.field small{display:block;color:var(--muted);font-weight:400}
+fieldset.qe{border:2px solid var(--line);border-radius:.5rem;background:var(--paper);margin:1rem 0;padding:.6rem 1rem 1rem}
+fieldset.qe legend{font-weight:700;padding:0 .3rem}
+.opt{display:grid;grid-template-columns:auto 1fr;gap:.5rem;align-items:center;margin:.35rem 0}
+.opt input[type=radio]{width:1.25rem;height:1.25rem;accent-color:var(--accent)}
+.opt label{font-weight:400}
+button,.btn{font:inherit;min-height:2.75rem;padding:.45rem 1rem;border:2px solid var(--accent);border-radius:.4rem;background:var(--paper);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+button.main,.btn.main{background:var(--accent);color:#fff;font-weight:600}
+button.quiet{border-color:var(--line)}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin:.75rem 0}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.size{font-weight:700}
+.msg{font-weight:600}.msg.bad{color:var(--bad)}
+.problems{color:var(--bad)}
+table{border-collapse:collapse;width:100%;background:var(--paper);margin:.75rem 0;font-size:.95rem}
+caption{text-align:left;font-weight:700;padding:.25rem 0}
+th,td{border:1px solid var(--line);padding:.35rem .5rem;text-align:center}
+th[scope=row],td.l{text-align:left}
+td.no{color:var(--bad);font-weight:700}
+.tablewrap{overflow-x:auto}
+.reteach{background:var(--paper);border-left:4px solid var(--bad);padding:.6rem 1rem;margin:.75rem 0}
+.reteach p{margin:.25rem 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{color:var(--muted);font-size:.9rem;padding:1.5rem 0 3rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <div class="mark">PassAlong</div>
+  <h1>Practice quizzes that travel as one small file and work with no signal.</h1>
+  <p class="lede">For teachers whose learners share old phones and buy data in small bundles. Write a quiz once, send one file, and learners practice offline with instant explanations. They send results back as a code short enough for one text message.</p>
+  <div class="tour" role="region" aria-labelledby="tourh">
+    <h2 id="tourh">Try it in one minute</h2>
+    <ol>
+      <li><a href="sample-quiz.html">Open the sample quiz as a learner</a>. Answer, check, and get your result code. You can turn on airplane mode first.</li>
+      <li><button type="button" id="demo" class="quiet">See a class's results</button> fills Step 3 with eight made-up learners' codes and one typo.</li>
+    </ol>
+  </div>
+</header>
+
+<main id="main">
+<section class="step" aria-labelledby="s1">
+  <h2 id="s1"><span class="n">1</span>Write the quiz</h2>
+  <p class="hint">Up to 20 multiple-choice questions. Add a short explanation for each one: learners see it after they check, even with no signal.</p>
+  <div class="row">
+    <div class="field"><label for="title">Quiz title</label><input type="text" id="title" maxlength="80"></div>
+    <div class="field"><label for="lang">Language for read-aloud</label>
+      <select id="lang">
+        <option value="en">English</option><option value="es">Español</option><option value="fr">Français</option>
+        <option value="pt">Português</option><option value="sw">Kiswahili</option><option value="hi">हिन्दी</option>
+        <option value="ar">العربية</option><option value="ko">한국어</option>
+      </select>
+      <small>Read-aloud uses the voices already on the learner's phone, so some languages may not be spoken on some phones.</small></div>
+  </div>
+  <div class="field"><label for="intro">Instructions for learners <small>optional</small></label><input type="text" id="intro" maxlength="200"></div>
+  <div class="field"><label for="phone">Your phone number for result texts <small>optional. It is written into the quiz file so the "Send as text message" button can open a message to you. Leave it blank if you will share the file widely.</small></label><input type="tel" id="phone" maxlength="20" autocomplete="off"></div>
+  <div id="qs"></div>
+  <div class="actions">
+    <button type="button" id="addq">Add a question</button>
+    <button type="button" id="blank" class="quiet">Start a blank quiz</button>
+    <button type="button" id="resetsample" class="quiet">Load the sample quiz</button>
+  </div>
+  <p id="editmsg" class="msg" aria-live="polite"></p>
+</section>
+
+<section class="step" aria-labelledby="s2">
+  <h2 id="s2"><span class="n">2</span>Send one file</h2>
+  <p class="hint">The quiz becomes a single web page file with no images, fonts, or trackers. Send it once by WhatsApp, Bluetooth, or a USB stick. Learners open it in the phone's browser, offline, as many times as they like.</p>
+  <p>Your quiz file: <span class="size" id="size">-</span></p>
+  <div id="problems" class="problems" role="alert"></div>
+  <div class="actions">
+    <button type="button" id="download" class="main">Download quiz file</button>
+    <button type="button" id="share" hidden>Share file</button>
+    <button type="button" id="preview">Preview as a learner</button>
+  </div>
+</section>
+
+<section class="step" aria-labelledby="s3">
+  <h2 id="s3"><span class="n">3</span>See what to reteach</h2>
+  <p class="hint">Paste the codes learners texted you, one per line. Codes are checked against the quiz, typos are caught, and you see which questions the class found hardest and which wrong answer they chose.</p>
+  <p id="against"></p>
+  <div class="field"><label for="openquiz">Checking an older quiz? Open its quiz file <small>The file you sent learners also works as the answer key.</small></label><input type="file" id="openquiz" accept=".html,.htm,text/html"></div>
+  <div class="field"><label for="codes">Result codes</label><textarea id="codes" rows="6" spellcheck="false" placeholder="PA-XXXX-NAME-XXXX-XX"></textarea></div>
+  <div class="actions"><button type="button" id="check" class="main">Show results</button><button type="button" id="csv" hidden>Download results (CSV)</button></div>
+  <div id="out" aria-live="polite"></div>
+</section>
+</main>
+<footer>PassAlong is open source. Works in any modern browser. The quiz file stores answers only on the learner's phone; nothing is uploaded anywhere. Demo data is made up.</footer>
+</div>
+
+<script src="codec.js"></script>
+<script src="quizfile.js"></script>
+<script src="sample.js"></script>
+<script>
+var C = PassAlongCodec();
+var CODEC_SRC = PassAlongCodec.toString();
+var EKEY = 'passalong-editor';
+var L = 'ABCD';
+var $ = function (id) { return document.getElementById(id); };
+var quiz;
+try { quiz = JSON.parse(localStorage.getItem(EKEY)); } catch (e) {}
+if (!quiz || !quiz.questions) quiz = JSON.parse(JSON.stringify(SAMPLE_QUIZ));
+var resultsQuiz = null; // set when a quiz file is opened in Step 3
+
+function save() { try { localStorage.setItem(EKEY, JSON.stringify(quiz)); } catch (e) {} refreshShare(); }
+
+function blankQ() { return { text: '', options: ['', '', '', ''], answer: 0, explain: '' }; }
+
+function renderEditor() {
+  $('title').value = quiz.title || ''; $('intro').value = quiz.intro || '';
+  $('lang').value = quiz.lang || 'en'; $('phone').value = quiz.phone || '';
+  var box = $('qs'); box.innerHTML = '';
+  quiz.questions.forEach(function (q, i) {
+    while (q.options.length < 4) q.options.push('');
+    var fs = document.createElement('fieldset'); fs.className = 'qe';
+    var h = '<legend>Question ' + (i + 1) + '</legend>' +
+      '<div class="field"><label for="qt' + i + '">Question</label><textarea id="qt' + i + '" data-k="text" rows="2"></textarea></div>' +
+      '<p class="hint" id="oh' + i + '">Answer options. Select the correct one. Leave C or D empty to use fewer options.</p>';
+    for (var k = 0; k < 4; k++) {
+      h += '<div class="opt"><input type="radio" name="ans' + i + '" id="a' + i + k + '" value="' + k + '" aria-label="Option ' + L[k] + ' is correct" aria-describedby="oh' + i + '">' +
+        '<span><label for="o' + i + k + '">Option ' + L[k] + '</label><input type="text" id="o' + i + k + '" data-o="' + k + '" maxlength="120"></span></div>';
+    }
+    h += '<div class="field"><label for="qx' + i + '">Explanation shown after checking <small>optional, but it is what makes practice useful offline</small></label><textarea id="qx' + i + '" data-k="explain" rows="2"></textarea></div>' +
+      '<button type="button" class="quiet" data-del="' + i + '">Remove question ' + (i + 1) + '</button>';
+    fs.innerHTML = h; box.appendChild(fs);
+    $('qt' + i).value = q.text; $('qx' + i).value = q.explain || '';
+    for (var k2 = 0; k2 < 4; k2++) $('o' + i + k2).value = q.options[k2];
+    $('a' + i + q.answer).checked = true;
+    fs.addEventListener('input', function (e) {
+      var t = e.target;
+      if (t.dataset.k) q[t.dataset.k] = t.value;
+      else if (t.dataset.o) q.options[+t.dataset.o] = t.value;
+      else if (t.type === 'radio') q.answer = +t.value;
+      save();
+    });
+    fs.addEventListener('change', function (e) { if (e.target.type === 'radio') { q.answer = +e.target.value; save(); } });
+  });
+  box.querySelectorAll('[data-del]').forEach(function (b) {
+    b.onclick = function () {
+      if (quiz.questions.length === 1) { $('editmsg').textContent = 'A quiz needs at least one question.'; return; }
+      quiz.questions.splice(+b.dataset.del, 1); save(); renderEditor();
+      $('editmsg').textContent = 'Question removed.';
+    };
+  });
+  refreshShare();
+}
+['title', 'intro', 'lang', 'phone'].forEach(function (id) {
+  $(id).addEventListener('input', function () { quiz[id] = $(id).value; save(); });
+});
+$('addq').onclick = function () {
+  if (quiz.questions.length >= 20) { $('editmsg').textContent = 'The limit is 20 questions, so the result code stays short.'; return; }
+  quiz.questions.push(blankQ()); save(); renderEditor();
+  $('qt' + (quiz.questions.length - 1)).focus();
+};
+$('blank').onclick = function () { quiz = { title: '', intro: '', lang: 'en', phone: '', questions: [blankQ()] }; save(); renderEditor(); $('title').focus(); };
+$('resetsample').onclick = function () { quiz = JSON.parse(JSON.stringify(SAMPLE_QUIZ)); save(); renderEditor(); $('editmsg').textContent = 'Sample quiz loaded.'; };
+
+// Clean copy for export: drop empty options and remap the correct answer.
+function exportQuiz() {
+  var problems = [];
+  if (!String(quiz.title).trim()) problems.push('Add a quiz title.');
+  var qs = quiz.questions.map(function (q, i) {
+    var keep = [], answer = -1;
+    q.options.forEach(function (o, k) { if (String(o).trim()) { if (k === q.answer) answer = keep.length; keep.push(String(o).trim()); } });
+    if (!String(q.text).trim()) problems.push('Question ' + (i + 1) + ' has no text.');
+    if (keep.length < 2) problems.push('Question ' + (i + 1) + ' needs at least two options.');
+    else if (answer < 0) problems.push('Question ' + (i + 1) + ': the option marked correct is empty.');
+    return { text: String(q.text).trim(), options: keep, answer: answer, explain: String(q.explain || '').trim() };
+  });
+  return { problems: problems, quiz: { title: String(quiz.title).trim(), intro: String(quiz.intro || '').trim(), lang: quiz.lang || 'en', phone: String(quiz.phone || '').replace(/[^0-9+]/g, ''), questions: qs } };
+}
+function fileName(q) { return (q.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'quiz') + '.html'; }
+function refreshShare() {
+  var r = exportQuiz();
+  $('problems').innerHTML = r.problems.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+  var ok = !r.problems.length;
+  ['download', 'preview', 'share'].forEach(function (id) { $(id).disabled = !ok; });
+  if (ok) {
+    var bytes = new Blob([buildQuizFile(r.quiz, CODEC_SRC)]).size;
+    $('size').textContent = (bytes / 1024).toFixed(1) + ' KB (' + r.quiz.questions.length + ' questions)';
+  } else $('size').textContent = 'fix the items below first';
+  if (!resultsQuiz) $('against').textContent = ok ? 'Checking codes against: "' + r.quiz.title + '" (quiz ID ' + C.quizId(r.quiz) + ').' : '';
+}
+function quizBlob() { var r = exportQuiz(); return { q: r.quiz, blob: new Blob([buildQuizFile(r.quiz, CODEC_SRC)], { type: 'text/html' }) }; }
+$('download').onclick = function () {
+  var x = quizBlob(), a = document.createElement('a');
+  a.href = URL.createObjectURL(x.blob); a.download = fileName(x.q); document.body.appendChild(a); a.click(); a.remove();
+};
+$('preview').onclick = function () { window.open(URL.createObjectURL(quizBlob().blob), '_blank'); };
+(function () {
+  try {
+    var f = new File(['x'], 'x.html', { type: 'text/html' });
+    if (navigator.canShare && navigator.canShare({ files: [f] })) {
+      $('share').hidden = false;
+      $('share').onclick = function () {
+        var x = quizBlob();
+        navigator.share({ files: [new File([x.blob], fileName(x.q), { type: 'text/html' })], title: x.q.title }).catch(function () {});
+      };
+    }
+  } catch (e) {}
+})();
+
+// Step 3: results
+$('openquiz').onchange = function () {
+  var f = this.files[0]; if (!f) return;
+  f.text().then(function (t) {
+    var m = t.match(/<script type="application\/json" id="quiz">([\s\S]*?)<\/script>/);
+    try { resultsQuiz = JSON.parse(m[1]); } catch (e) { resultsQuiz = null; }
+    $('against').textContent = resultsQuiz ? 'Checking codes against the opened file: "' + resultsQuiz.title + '" (quiz ID ' + C.quizId(resultsQuiz) + ').' : 'That file is not a PassAlong quiz.';
+  });
+};
+$('demo').onclick = function () {
+  resultsQuiz = SAMPLE_QUIZ;
+  $('against').textContent = 'Checking codes against the sample quiz: "' + SAMPLE_QUIZ.title + '" (quiz ID ' + C.quizId(SAMPLE_QUIZ) + ').';
+  var lines = SAMPLE_RESULTS.map(function (r) { return C.encode(SAMPLE_QUIZ, r[0], r[1]); });
+  var typo = lines[2].split('-'); typo[3] = typo[3].replace(/.$/, function (c) { return c === '0' ? '1' : '0'; });
+  lines.push(typo.join('-'));
+  $('codes').value = lines.join('\n');
+  showResults();
+  $('s3').scrollIntoView();
+  $('codes').focus();
+};
+var lastCsv = '';
+function showResults() {
+  var q = resultsQuiz || exportQuiz().quiz, n = q.questions.length;
+  var byName = {}, bad = [];
+  $('codes').value.split(/\r?\n/).forEach(function (line, i) {
+    if (!line.trim()) return;
+    var r = C.decode(q, line.trim());
+    if (r.ok) byName[r.name] = r; else bad.push('Line ' + (i + 1) + ' (' + line.trim() + '): ' + r.reason + '.');
+  });
+  var rows = Object.keys(byName).map(function (k) { return byName[k]; });
+  var out = $('out');
+  if (!rows.length) { out.innerHTML = '<p class="msg bad">No valid codes yet.</p>' + bad.map(function (b) { return '<p>' + esc(b) + '</p>'; }).join(''); $('csv').hidden = true; return; }
+  var right = q.questions.map(function (qq, j) { return rows.filter(function (r) { return r.answers[j] === qq.answer; }).length; });
+  var h = '<p class="msg">' + rows.length + ' learner' + (rows.length > 1 ? 's' : '') + ' checked' + (bad.length ? ', ' + bad.length + (bad.length > 1 ? ' codes need' : ' code needs') + ' attention' : '') + '.</p>';
+  // Reteach: questions under 70% correct, hardest first, with the most chosen wrong answer.
+  var order = right.map(function (c, j) { return j; }).filter(function (j) { return right[j] / rows.length < 0.7; })
+    .sort(function (a, b) { return right[a] - right[b]; });
+  if (order.length) {
+    h += '<h3>Reteach first</h3>';
+    order.forEach(function (j) {
+      var qq = q.questions[j], counts = qq.options.map(function () { return 0; });
+      rows.forEach(function (r) { if (r.answers[j] !== qq.answer) counts[r.answers[j]]++; });
+      var top = counts.indexOf(Math.max.apply(null, counts));
+      h += '<div class="reteach"><p><b>Question ' + (j + 1) + ': ' + esc(qq.text) + '</b></p><p>' + right[j] + ' of ' + rows.length + ' got it right on the first try. ' +
+        (counts[top] ? 'Most common wrong answer: <b>' + L[top] + '. ' + esc(qq.options[top]) + '</b> (' + counts[top] + ' learner' + (counts[top] > 1 ? 's' : '') + ').' : '') + '</p></div>';
+    });
+  } else h += '<p>Every question was answered correctly by at least 70% of learners on the first try.</p>';
+  h += '<div class="tablewrap"><table><caption>First-try answers by learner</caption><thead><tr><th scope="col">Learner</th><th scope="col">Score</th>';
+  for (var j = 0; j < n; j++) h += '<th scope="col">Q' + (j + 1) + '</th>';
+  h += '</tr></thead><tbody>';
+  var csv = ['Learner,Score,' + q.questions.map(function (x, j) { return 'Q' + (j + 1); }).join(',')];
+  rows.forEach(function (r) {
+    var s = r.answers.filter(function (a, j) { return a === q.questions[j].answer; }).length;
+    h += '<tr><th scope="row">' + esc(r.name) + '</th><td>' + s + '/' + n + '</td>';
+    r.answers.forEach(function (a, j) {
+      var ok = a === q.questions[j].answer;
+      h += ok ? '<td>&#10003;<span class="sr"> correct</span></td>' : '<td class="no">&#10007; ' + L[a] + '<span class="sr"> wrong, chose ' + L[a] + '</span></td>';
+    });
+    h += '</tr>';
+    csv.push(r.name + ',' + s + ',' + r.answers.map(function (a) { return L[a]; }).join(','));
+  });
+  h += '<tr><th scope="row">Class</th><td></td>' + right.map(function (c) { return '<td>' + Math.round(100 * c / rows.length) + '%</td>'; }).join('') + '</tr></tbody></table></div>';
+  if (bad.length) h += '<h3>Codes that need attention</h3>' + bad.map(function (b) { return '<p>' + esc(b) + '</p>'; }).join('');
+  out.innerHTML = h;
+  lastCsv = csv.join('\n'); $('csv').hidden = false;
+}
+$('check').onclick = showResults;
+$('csv').onclick = function () {
+  var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lastCsv], { type: 'text/csv' })); a.download = 'passalong-results.csv';
+  document.body.appendChild(a); a.click(); a.remove();
+};
+renderEditor();
+</script>
+</body>
+</html>
