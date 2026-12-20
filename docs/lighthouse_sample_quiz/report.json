@@ -4,13 +4,13 @@
   "mainDocumentUrl": "https://passalong.musunsai.workers.dev/sample-quiz",
   "finalDisplayedUrl": "https://passalong.musunsai.workers.dev/sample-quiz",
   "finalUrl": "https://passalong.musunsai.workers.dev/sample-quiz",
-  "fetchTime": "2026-12-20T10:11:01.173Z",
+  "fetchTime": "2026-12-20T10:22:17.951Z",
   "gatherMode": "navigation",
   "runWarnings": [],
   "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
   "environment": {
     "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-    "benchmarkIndex": 244,
+    "benchmarkIndex": 259.5,
     "credits": {
       "axe-core": "4.14.0",
       "ard": "0.91 (f073b1e)"
@@ -1456,63 +1456,6 @@
           {
             "featureId": {
               "type": "link",
-              "text": "scroll-driven-animations",
-              "url": "https://webstatus.dev/features/scroll-driven-animations"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "limited",
-              "displayString": "Limited Availability"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "text-wrap-pretty",
-              "url": "https://webstatus.dev/features/text-wrap-pretty"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "limited",
-              "displayString": "Limited Availability"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "referencetarget",
-              "url": "https://webstatus.dev/features/referencetarget"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "limited",
-              "displayString": "Limited Availability"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/_next/static/immutable/chunks/1yirfd-h1xdyu.js",
-              "urlProvider": "network",
-              "line": 0,
-              "column": 7839
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
               "text": "zstd",
               "url": "https://webstatus.dev/features/zstd"
             },
@@ -1532,103 +1475,8 @@
           {
             "featureId": {
               "type": "link",
-              "text": "scrollend",
-              "url": "https://webstatus.dev/features/scrollend"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "low",
-              "displayString": "Newly Available (2025-12-12)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/_next/static/immutable/chunks/1yirfd-h1xdyu.js",
-              "urlProvider": "network",
-              "line": 0,
-              "column": 176665
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "content-visibility",
-              "url": "https://webstatus.dev/features/content-visibility"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "low",
-              "displayString": "Newly Available (2025-09-15)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "scrollbar-width",
-              "url": "https://webstatus.dev/features/scrollbar-width"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "low",
-              "displayString": "Newly Available (2024-12-11)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "fetch-priority",
-              "url": "https://webstatus.dev/features/fetch-priority"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "low",
-              "displayString": "Newly Available (2024-10-29)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "text-wrap",
-              "url": "https://webstatus.dev/features/text-wrap"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "low",
-              "displayString": "Newly Available (2024-10-17)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "relative-color",
-              "url": "https://webstatus.dev/features/relative-color"
+              "text": "http3",
+              "url": "https://webstatus.dev/features/http3"
             },
             "displayStatus": {
               "type": "baseline-status",
@@ -1637,235 +1485,7 @@
             },
             "source": {
               "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "backdrop-filter",
-              "url": "https://webstatus.dev/features/backdrop-filter"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "low",
-              "displayString": "Newly Available (2024-09-16)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "registered-custom-properties",
-              "url": "https://webstatus.dev/features/registered-custom-properties"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "low",
-              "displayString": "Newly Available (2024-07-09)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "text-wrap-balance",
-              "url": "https://webstatus.dev/features/text-wrap-balance"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2024-05-13)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "promise-withresolvers",
-              "url": "https://webstatus.dev/features/promise-withresolvers"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2024-03-05)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "pptr:evaluateHandle;WaitForHelper.waitForStableDom%20(file%3A%2F%2F%2FC%3A%2FUsers%2Fuser%2FAppData%2FRoaming%2Fnpm%2Fnode_modules%2Fchrome-devtools-mcp%2Fout%2FDefault%2Fgen%2Fsrc%2Futils%2FWaitForHelper.js%3A94%3A28)",
-              "urlProvider": "network",
-              "line": 10,
-              "column": 42
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "has",
-              "url": "https://webstatus.dev/features/has"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2023-12-19)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "masks",
-              "url": "https://webstatus.dev/features/masks"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2023-12-07)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "aria-attribute-reflection",
-              "url": "https://webstatus.dev/features/aria-attribute-reflection"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2023-10-24)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/_next/static/immutable/chunks/1yirfd-h1xdyu.js",
-              "urlProvider": "network",
-              "line": 0,
-              "column": 7618
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "contain-intrinsic-size",
-              "url": "https://webstatus.dev/features/contain-intrinsic-size"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2023-09-18)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "overflow",
-              "url": "https://webstatus.dev/features/overflow"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2023-09-18)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "compression-streams",
-              "url": "https://webstatus.dev/features/compression-streams"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2023-05-09)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://static.cdninstagram.com/rsrc.php/v4i_Rr4/yB/l/ko_KR-j/_FnQL7yqTvxP6yzmpo_O1Qrs9apjveVWeirIckoLun2bjbMkEoHvJt8VMEwQYS-pdaqiQfP3KyVtj5BWZjAbg97B8HRw72hX0XdqdBF65WnbkAXFBdtEN294XDU3wMTankLdurylTEcHhHSa-RJGKNY26EcuG2PiEUKJvkB2V-HjA6CdKWJWT_1lbbKVq9WvKw2n0MVVwvxZBoPDmTmlltTJQJy-FEXpx6w4YLM.js",
-              "urlProvider": "network",
-              "line": 398,
-              "column": 232
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "lab",
-              "url": "https://webstatus.dev/features/lab"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2023-05-09)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "color-mix",
-              "url": "https://webstatus.dev/features/color-mix"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2023-05-09)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
+              "url": "https://passalong.musunsai.workers.dev/sample-quiz",
               "urlProvider": "network",
               "line": -2,
               "column": -2
@@ -1893,82 +1513,6 @@
           {
             "featureId": {
               "type": "link",
-              "text": "container-queries",
-              "url": "https://webstatus.dev/features/container-queries"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2023-02-14)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "viewport-unit-variants",
-              "url": "https://webstatus.dev/features/viewport-unit-variants"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2022-12-05)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "overflow-clip",
-              "url": "https://webstatus.dev/features/overflow-clip"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2022-09-12)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "individual-transforms",
-              "url": "https://webstatus.dev/features/individual-transforms"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2022-08-05)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
               "text": "focus-visible",
               "url": "https://webstatus.dev/features/focus-visible"
             },
@@ -1988,329 +1532,6 @@
           {
             "featureId": {
               "type": "link",
-              "text": "cascade-layers",
-              "url": "https://webstatus.dev/features/cascade-layers"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2022-03-14)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "appearance",
-              "url": "https://webstatus.dev/features/appearance"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2022-03-14)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "logical-properties",
-              "url": "https://webstatus.dev/features/logical-properties"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2021-09-20)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "aspect-ratio",
-              "url": "https://webstatus.dev/features/aspect-ratio"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2021-09-20)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "file-selector-button",
-              "url": "https://webstatus.dev/features/file-selector-button"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2021-04-26)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "clip-path",
-              "url": "https://webstatus.dev/features/clip-path"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2021-01-21)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "where",
-              "url": "https://webstatus.dev/features/where"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2021-01-21)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "is",
-              "url": "https://webstatus.dev/features/is"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2021-01-21)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "not",
-              "url": "https://webstatus.dev/features/not"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2021-01-21)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "text-underline-offset",
-              "url": "https://webstatus.dev/features/text-underline-offset"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2020-11-19)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "nullish-coalescing",
-              "url": "https://webstatus.dev/features/nullish-coalescing"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2020-09-16)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": 0,
-              "column": 0
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "logical-assignments",
-              "url": "https://webstatus.dev/features/logical-assignments"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2020-09-16)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": 0,
-              "column": 0
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "will-change",
-              "url": "https://webstatus.dev/features/will-change"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2020-01-15)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "slot",
-              "url": "https://webstatus.dev/features/slot"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2020-01-15)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "intersection-observer",
-              "url": "https://webstatus.dev/features/intersection-observer"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2019-03-25)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/_next/static/immutable/chunks/1vrda977aaeg_.js",
-              "urlProvider": "network",
-              "line": 0,
-              "column": 11557
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "aborting",
-              "url": "https://webstatus.dev/features/aborting"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2019-03-25)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/_next/static/immutable/chunks/1yirfd-h1xdyu.js",
-              "urlProvider": "network",
-              "line": 0,
-              "column": 63443
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "grid",
-              "url": "https://webstatus.dev/features/grid"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2017-10-17)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
               "text": "flexbox",
               "url": "https://webstatus.dev/features/flexbox"
             },
@@ -2322,25 +1543,6 @@
             "source": {
               "type": "source-location",
               "url": "https://passalong.musunsai.workers.dev/sample-quiz",
-              "urlProvider": "network",
-              "line": -2,
-              "column": -2
-            }
-          },
-          {
-            "featureId": {
-              "type": "link",
-              "text": "text-indent",
-              "url": "https://webstatus.dev/features/text-indent"
-            },
-            "displayStatus": {
-              "type": "baseline-status",
-              "status": "high",
-              "displayString": "Widely Available (2015-07-29)"
-            },
-            "source": {
-              "type": "source-location",
-              "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
               "urlProvider": "network",
               "line": -2,
               "column": -2
@@ -3296,985 +2498,973 @@
   "timing": {
     "entries": [
       {
-        "startTime": 3129561.4,
+        "startTime": 3828447.76,
         "name": "lh:config",
-        "duration": 1514.81,
+        "duration": 456.65,
         "entryType": "measure"
       },
       {
-        "startTime": 3129566.16,
+        "startTime": 3828448.31,
         "name": "lh:config:resolveArtifactsToDefns",
-        "duration": 0.83,
+        "duration": 0.34,
         "entryType": "measure"
       },
       {
-        "startTime": 3152372.66,
-        "name": "lh:config",
-        "duration": 330.93,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3152373.41,
-        "name": "lh:config:resolveArtifactsToDefns",
-        "duration": 0.43,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3152703.64,
+        "startTime": 3828904.57,
         "name": "lh:runner:gather",
-        "duration": 34195.84,
+        "duration": 8100.33,
         "entryType": "measure"
       },
       {
-        "startTime": 3152703.81,
+        "startTime": 3828904.66,
         "name": "lh:driver:connect",
-        "duration": 9.08,
+        "duration": 37.9,
         "entryType": "measure"
       },
       {
-        "startTime": 3152712.94,
+        "startTime": 3828942.63,
         "name": "lh:driver:navigate",
-        "duration": 170.96,
+        "duration": 202.57,
         "entryType": "measure"
       },
       {
-        "startTime": 3152884.09,
+        "startTime": 3829145.29,
         "name": "lh:gather:getBenchmarkIndex",
-        "duration": 2084.4,
+        "duration": 2445.62,
         "entryType": "measure"
       },
       {
-        "startTime": 3154968.54,
+        "startTime": 3831590.94,
         "name": "lh:gather:getVersion",
-        "duration": 10.81,
+        "duration": 5.57,
         "entryType": "measure"
       },
       {
-        "startTime": 3154979.42,
+        "startTime": 3831598.38,
         "name": "lh:gather:getDevicePixelRatio",
-        "duration": 28.46,
+        "duration": 185.6,
         "entryType": "measure"
       },
       {
-        "startTime": 3155008.68,
+        "startTime": 3831785.82,
         "name": "lh:prepare:navigationMode",
-        "duration": 4182.75,
+        "duration": 683.18,
         "entryType": "measure"
       },
       {
-        "startTime": 3155017.49,
+        "startTime": 3831796.35,
         "name": "lh:gather:getVersion",
-        "duration": 7.68,
+        "duration": 6.38,
         "entryType": "measure"
       },
       {
-        "startTime": 3155166.8,
+        "startTime": 3832242.08,
         "name": "lh:storage:clearDataForOrigin",
-        "duration": 126.91,
+        "duration": 111.82,
         "entryType": "measure"
       },
       {
-        "startTime": 3155294.32,
+        "startTime": 3832353.95,
         "name": "lh:storage:clearBrowserCaches",
-        "duration": 3893.28,
+        "duration": 109.48,
         "entryType": "measure"
       },
       {
-        "startTime": 3159189.35,
+        "startTime": 3832464.68,
         "name": "lh:gather:prepareThrottlingAndNetwork",
-        "duration": 2.06,
+        "duration": 4.28,
         "entryType": "measure"
       },
       {
-        "startTime": 3159224.66,
+        "startTime": 3832506.69,
         "name": "lh:driver:navigate",
-        "duration": 18892.02,
+        "duration": 2564.61,
         "entryType": "measure"
       },
       {
-        "startTime": 3185647.87,
+        "startTime": 3836036.7,
         "name": "lh:computed:NetworkRecords",
-        "duration": 1.33,
+        "duration": 0.42,
         "entryType": "measure"
       },
       {
-        "startTime": 3185651.06,
+        "startTime": 3836037.23,
         "name": "lh:gather:getArtifact:WebMCP",
-        "duration": 18.13,
+        "duration": 42.29,
         "entryType": "measure"
       },
       {
-        "startTime": 3185669.24,
+        "startTime": 3836079.56,
         "name": "lh:gather:getArtifact:WebMcpSchemaIssues",
-        "duration": 0.03,
+        "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 3185669.28,
+        "startTime": 3836079.6,
         "name": "lh:gather:getArtifact:LlmsTxt",
-        "duration": 48.79,
+        "duration": 34.96,
         "entryType": "measure"
       },
       {
-        "startTime": 3185719.17,
+        "startTime": 3836114.6,
         "name": "lh:gather:getArtifact:DevtoolsLog",
-        "duration": 0.05,
+        "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 3185719.24,
+        "startTime": 3836114.64,
         "name": "lh:gather:getArtifact:Trace",
-        "duration": 0.09,
+        "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 3185719.36,
+        "startTime": 3836114.67,
         "name": "lh:gather:getArtifact:Accessibility",
-        "duration": 692.25,
+        "duration": 661.74,
         "entryType": "measure"
       },
       {
-        "startTime": 3186411.64,
+        "startTime": 3836776.47,
         "name": "lh:gather:getArtifact:AnchorElements",
-        "duration": 18.67,
+        "duration": 34.12,
         "entryType": "measure"
       },
       {
-        "startTime": 3186430.35,
+        "startTime": 3836810.63,
         "name": "lh:gather:getArtifact:ConsoleMessages",
         "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 3186430.38,
+        "startTime": 3836810.66,
         "name": "lh:gather:getArtifact:Doctype",
-        "duration": 2.02,
+        "duration": 2.44,
         "entryType": "measure"
       },
       {
-        "startTime": 3186432.44,
+        "startTime": 3836813.15,
         "name": "lh:gather:getArtifact:Inputs",
-        "duration": 11.35,
+        "duration": 28.76,
         "entryType": "measure"
       },
       {
-        "startTime": 3186443.84,
+        "startTime": 3836841.95,
         "name": "lh:gather:getArtifact:ImageElements",
-        "duration": 6.05,
+        "duration": 6.31,
         "entryType": "measure"
       },
       {
-        "startTime": 3186449.96,
+        "startTime": 3836848.31,
         "name": "lh:gather:getArtifact:InspectorIssues",
         "duration": 0.04,
         "entryType": "measure"
       },
       {
-        "startTime": 3186450.02,
+        "startTime": 3836848.36,
         "name": "lh:gather:getArtifact:LinkElements",
-        "duration": 5.5,
+        "duration": 6.71,
         "entryType": "measure"
       },
       {
-        "startTime": 3186455.21,
+        "startTime": 3836854.92,
         "name": "lh:computed:MainResource",
-        "duration": 0.25,
+        "duration": 0.12,
         "entryType": "measure"
       },
       {
-        "startTime": 3186455.55,
+        "startTime": 3836855.11,
         "name": "lh:gather:getArtifact:MainDocumentContent",
-        "duration": 1.99,
+        "duration": 3,
         "entryType": "measure"
       },
       {
-        "startTime": 3186457.57,
+        "startTime": 3836858.15,
         "name": "lh:gather:getArtifact:MetaElements",
-        "duration": 4.85,
+        "duration": 5.78,
         "entryType": "measure"
       },
       {
-        "startTime": 3186462.46,
+        "startTime": 3836863.96,
         "name": "lh:gather:getArtifact:NetworkUserAgent",
-        "duration": 0.09,
+        "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3186462.57,
+        "startTime": 3836863.98,
         "name": "lh:gather:getArtifact:RobotsTxt",
-        "duration": 56.29,
+        "duration": 22.54,
         "entryType": "measure"
       },
       {
-        "startTime": 3186518.92,
+        "startTime": 3836886.58,
         "name": "lh:gather:getArtifact:AgentResourceDiscovery",
-        "duration": 242.06,
+        "duration": 85.34,
         "entryType": "measure"
       },
       {
-        "startTime": 3186761.06,
+        "startTime": 3836971.98,
         "name": "lh:gather:getArtifact:Scripts",
-        "duration": 66.64,
+        "duration": 4.37,
         "entryType": "measure"
       },
       {
-        "startTime": 3186827.79,
+        "startTime": 3836976.41,
         "name": "lh:gather:getArtifact:SourceMaps",
-        "duration": 0.07,
+        "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 3186827.89,
+        "startTime": 3836976.44,
         "name": "lh:gather:getArtifact:Stacks",
-        "duration": 63.02,
+        "duration": 21.15,
         "entryType": "measure"
       },
       {
-        "startTime": 3186827.9,
+        "startTime": 3836976.45,
         "name": "lh:gather:collectStacks",
-        "duration": 62.96,
+        "duration": 21.11,
         "entryType": "measure"
       },
       {
-        "startTime": 3186890.93,
+        "startTime": 3836997.61,
         "name": "lh:gather:getArtifact:ViewportDimensions",
-        "duration": 2.26,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3186893.23,
-        "name": "lh:gather:getArtifact:FullPageScreenshot",
-        "duration": 0.06,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3186899.88,
-        "name": "lh:runner:audit",
-        "duration": 841.52,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3186899.94,
-        "name": "lh:runner:auditing",
-        "duration": 840.86,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3186901.53,
-        "name": "lh:audit:is-on-https",
-        "duration": 4.23,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3186906.67,
-        "name": "lh:audit:redirects-http",
-        "duration": 2.94,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3186910.2,
-        "name": "lh:audit:cumulative-layout-shift",
-        "duration": 328.09,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3186910.9,
-        "name": "lh:computed:CumulativeLayoutShift",
-        "duration": 324.07,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3186910.92,
-        "name": "lh:computed:ProcessedTrace",
-        "duration": 258.41,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187238.7,
-        "name": "lh:audit:errors-in-console",
-        "duration": 3.08,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187239.52,
-        "name": "lh:computed:JSBundles",
-        "duration": 0.03,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187242.73,
-        "name": "lh:audit:image-aspect-ratio",
-        "duration": 2.9,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187246.44,
-        "name": "lh:audit:image-size-responsive",
-        "duration": 5.66,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187247.3,
-        "name": "lh:computed:ImageRecords",
-        "duration": 0.27,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187252.67,
-        "name": "lh:audit:deprecations",
-        "duration": 1.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187254.68,
-        "name": "lh:audit:third-party-cookies",
-        "duration": 2.17,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187257.43,
-        "name": "lh:audit:valid-source-maps",
-        "duration": 2.27,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187258.03,
-        "name": "lh:computed:EntityClassification",
-        "duration": 0.05,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187260.1,
-        "name": "lh:audit:csp-xss",
         "duration": 1.98,
         "entryType": "measure"
       },
       {
-        "startTime": 3187262.45,
-        "name": "lh:audit:has-hsts",
-        "duration": 1.74,
+        "startTime": 3836999.62,
+        "name": "lh:gather:getArtifact:FullPageScreenshot",
+        "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187264.54,
-        "name": "lh:audit:origin-isolation",
-        "duration": 2.4,
+        "startTime": 3837005.09,
+        "name": "lh:runner:audit",
+        "duration": 814.63,
         "entryType": "measure"
       },
       {
-        "startTime": 3187267.44,
-        "name": "lh:audit:clickjacking-mitigation",
-        "duration": 7.05,
+        "startTime": 3837005.11,
+        "name": "lh:runner:auditing",
+        "duration": 814.24,
         "entryType": "measure"
       },
       {
-        "startTime": 3187275.01,
-        "name": "lh:audit:trusted-types-xss",
-        "duration": 2.43,
+        "startTime": 3837005.9,
+        "name": "lh:audit:is-on-https",
+        "duration": 1.85,
         "entryType": "measure"
       },
       {
-        "startTime": 3187278.16,
-        "name": "lh:audit:accesskeys",
-        "duration": 1.9,
+        "startTime": 3837008.05,
+        "name": "lh:audit:redirects-http",
+        "duration": 0.83,
         "entryType": "measure"
       },
       {
-        "startTime": 3187280.61,
-        "name": "lh:audit:aria-allowed-attr",
-        "duration": 9.6,
+        "startTime": 3837009.08,
+        "name": "lh:audit:cumulative-layout-shift",
+        "duration": 104.19,
         "entryType": "measure"
       },
       {
-        "startTime": 3187290.83,
-        "name": "lh:audit:aria-allowed-role",
-        "duration": 10.1,
+        "startTime": 3837009.27,
+        "name": "lh:computed:CumulativeLayoutShift",
+        "duration": 103.38,
         "entryType": "measure"
       },
       {
-        "startTime": 3187301.78,
-        "name": "lh:audit:aria-command-name",
-        "duration": 3.37,
+        "startTime": 3837009.28,
+        "name": "lh:computed:ProcessedTrace",
+        "duration": 34.16,
         "entryType": "measure"
       },
       {
-        "startTime": 3187305.9,
-        "name": "lh:audit:aria-conditional-attr",
-        "duration": 7.76,
+        "startTime": 3837113.54,
+        "name": "lh:audit:errors-in-console",
+        "duration": 1.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187314.21,
-        "name": "lh:audit:aria-deprecated-role",
-        "duration": 7.88,
+        "startTime": 3837113.85,
+        "name": "lh:computed:JSBundles",
+        "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187322.43,
-        "name": "lh:audit:aria-dialog-name",
-        "duration": 2.5,
+        "startTime": 3837114.82,
+        "name": "lh:audit:image-aspect-ratio",
+        "duration": 0.91,
         "entryType": "measure"
       },
       {
-        "startTime": 3187325.36,
-        "name": "lh:audit:aria-hidden-body",
-        "duration": 7.51,
+        "startTime": 3837115.98,
+        "name": "lh:audit:image-size-responsive",
+        "duration": 1,
         "entryType": "measure"
       },
       {
-        "startTime": 3187334.4,
-        "name": "lh:audit:aria-hidden-focus",
-        "duration": 2.91,
+        "startTime": 3837116.27,
+        "name": "lh:computed:ImageRecords",
+        "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 3187338.02,
-        "name": "lh:audit:aria-input-field-name",
-        "duration": 2.86,
+        "startTime": 3837117.24,
+        "name": "lh:audit:deprecations",
+        "duration": 2.08,
         "entryType": "measure"
       },
       {
-        "startTime": 3187341.42,
-        "name": "lh:audit:aria-meter-name",
-        "duration": 2.86,
+        "startTime": 3837119.69,
+        "name": "lh:audit:third-party-cookies",
+        "duration": 0.97,
         "entryType": "measure"
       },
       {
-        "startTime": 3187344.69,
-        "name": "lh:audit:aria-progressbar-name",
-        "duration": 2.57,
+        "startTime": 3837120.95,
+        "name": "lh:audit:valid-source-maps",
+        "duration": 1.04,
         "entryType": "measure"
       },
       {
-        "startTime": 3187347.81,
-        "name": "lh:audit:aria-prohibited-attr",
-        "duration": 7.86,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187356.04,
-        "name": "lh:audit:aria-required-attr",
-        "duration": 5.42,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187361.87,
-        "name": "lh:audit:aria-required-children",
-        "duration": 2.35,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187364.69,
-        "name": "lh:audit:aria-required-parent",
-        "duration": 4.5,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187369.77,
-        "name": "lh:audit:aria-roles",
-        "duration": 16.38,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187386.52,
-        "name": "lh:audit:aria-text",
-        "duration": 2.74,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187389.58,
-        "name": "lh:audit:aria-toggle-field-name",
-        "duration": 1.89,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187391.76,
-        "name": "lh:audit:aria-tooltip-name",
-        "duration": 2.97,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187395.06,
-        "name": "lh:audit:aria-treeitem-name",
-        "duration": 2.3,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187397.66,
-        "name": "lh:audit:aria-valid-attr-value",
-        "duration": 6.62,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187404.81,
-        "name": "lh:audit:aria-valid-attr",
-        "duration": 7.53,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187412.86,
-        "name": "lh:audit:button-name",
-        "duration": 6.86,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187420.26,
-        "name": "lh:audit:bypass",
-        "duration": 7.41,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187427.98,
-        "name": "lh:audit:color-contrast",
-        "duration": 4.54,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187433.08,
-        "name": "lh:audit:definition-list",
-        "duration": 4.09,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187437.73,
-        "name": "lh:audit:dlitem",
-        "duration": 3.95,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187442.28,
-        "name": "lh:audit:document-title",
-        "duration": 4.93,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187447.67,
-        "name": "lh:audit:duplicate-id-aria",
-        "duration": 3.95,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187451.91,
-        "name": "lh:audit:empty-heading",
-        "duration": 3.67,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187455.86,
-        "name": "lh:audit:form-field-multiple-labels",
-        "duration": 3.77,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187459.9,
-        "name": "lh:audit:frame-title",
-        "duration": 1.91,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187462.07,
-        "name": "lh:audit:heading-order",
-        "duration": 3.64,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187466.24,
-        "name": "lh:audit:html-has-lang",
-        "duration": 6.94,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187473.65,
-        "name": "lh:audit:html-lang-valid",
-        "duration": 6.41,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187480.54,
-        "name": "lh:audit:html-xml-lang-mismatch",
-        "duration": 3.64,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187484.61,
-        "name": "lh:audit:identical-links-same-purpose",
-        "duration": 6.22,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187491.31,
-        "name": "lh:audit:image-alt",
-        "duration": 2.41,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187493.98,
-        "name": "lh:audit:image-redundant-alt",
-        "duration": 2.37,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187496.61,
-        "name": "lh:audit:input-button-name",
-        "duration": 3.69,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187500.59,
-        "name": "lh:audit:input-image-alt",
-        "duration": 2.89,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187503.76,
-        "name": "lh:audit:label-content-name-mismatch",
-        "duration": 2.35,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187506.34,
-        "name": "lh:audit:label",
-        "duration": 3.36,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187509.93,
-        "name": "lh:audit:landmark-one-main",
-        "duration": 3.35,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187513.51,
-        "name": "lh:audit:link-name",
-        "duration": 6.91,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187520.83,
-        "name": "lh:audit:link-in-text-block",
-        "duration": 2.73,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187523.83,
-        "name": "lh:audit:list",
-        "duration": 2.69,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187526.79,
-        "name": "lh:audit:listitem",
-        "duration": 20.04,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187547.12,
-        "name": "lh:audit:meta-refresh",
-        "duration": 4.02,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187551.66,
-        "name": "lh:audit:meta-viewport",
-        "duration": 5.77,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187557.73,
-        "name": "lh:audit:object-alt",
-        "duration": 2.91,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187561,
-        "name": "lh:audit:select-name",
-        "duration": 3.09,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187564.38,
-        "name": "lh:audit:skip-link",
-        "duration": 5.73,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187570.43,
-        "name": "lh:audit:tabindex",
-        "duration": 5.58,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187576.33,
-        "name": "lh:audit:table-duplicate-name",
-        "duration": 4.05,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187580.85,
-        "name": "lh:audit:table-fake-caption",
-        "duration": 9.26,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187590.86,
-        "name": "lh:audit:target-size",
-        "duration": 7.79,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187598.99,
-        "name": "lh:audit:td-has-header",
-        "duration": 6.32,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187605.77,
-        "name": "lh:audit:td-headers-attr",
-        "duration": 4.01,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187610.18,
-        "name": "lh:audit:th-has-data-cells",
-        "duration": 7.89,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187618.73,
-        "name": "lh:audit:valid-lang",
-        "duration": 4.57,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187623.61,
-        "name": "lh:audit:video-caption",
-        "duration": 4.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187627.86,
-        "name": "lh:audit:custom-controls-labels",
+        "startTime": 3837121.25,
+        "name": "lh:computed:EntityClassification",
         "duration": 0.03,
         "entryType": "measure"
       },
       {
-        "startTime": 3187627.9,
+        "startTime": 3837122.18,
+        "name": "lh:audit:csp-xss",
+        "duration": 0.83,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837123.2,
+        "name": "lh:audit:has-hsts",
+        "duration": 0.77,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837124.15,
+        "name": "lh:audit:origin-isolation",
+        "duration": 0.76,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837125.1,
+        "name": "lh:audit:clickjacking-mitigation",
+        "duration": 0.72,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837126.01,
+        "name": "lh:audit:trusted-types-xss",
+        "duration": 0.73,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837126.99,
+        "name": "lh:audit:accesskeys",
+        "duration": 0.9,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837128.14,
+        "name": "lh:audit:aria-allowed-attr",
+        "duration": 3.9,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837132.36,
+        "name": "lh:audit:aria-allowed-role",
+        "duration": 9.82,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837142.7,
+        "name": "lh:audit:aria-command-name",
+        "duration": 1.72,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837145.01,
+        "name": "lh:audit:aria-conditional-attr",
+        "duration": 6.88,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837152.5,
+        "name": "lh:audit:aria-deprecated-role",
+        "duration": 27.67,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837180.48,
+        "name": "lh:audit:aria-dialog-name",
+        "duration": 1.65,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837182.54,
+        "name": "lh:audit:aria-hidden-body",
+        "duration": 5.85,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837188.69,
+        "name": "lh:audit:aria-hidden-focus",
+        "duration": 1.25,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837190.21,
+        "name": "lh:audit:aria-input-field-name",
+        "duration": 1.67,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837192.16,
+        "name": "lh:audit:aria-meter-name",
+        "duration": 1.36,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837193.82,
+        "name": "lh:audit:aria-progressbar-name",
+        "duration": 1.4,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837195.48,
+        "name": "lh:audit:aria-prohibited-attr",
+        "duration": 30.53,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837226.33,
+        "name": "lh:audit:aria-required-attr",
+        "duration": 6.32,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837233.19,
+        "name": "lh:audit:aria-required-children",
+        "duration": 5.46,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837239.2,
+        "name": "lh:audit:aria-required-parent",
+        "duration": 3.11,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837242.79,
+        "name": "lh:audit:aria-roles",
+        "duration": 4.14,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837247.21,
+        "name": "lh:audit:aria-text",
+        "duration": 3.51,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837251.67,
+        "name": "lh:audit:aria-toggle-field-name",
+        "duration": 2.46,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837254.4,
+        "name": "lh:audit:aria-tooltip-name",
+        "duration": 1.9,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837256.58,
+        "name": "lh:audit:aria-treeitem-name",
+        "duration": 3.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837260.19,
+        "name": "lh:audit:aria-valid-attr-value",
+        "duration": 4.8,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837265.46,
+        "name": "lh:audit:aria-valid-attr",
+        "duration": 6.5,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837272.24,
+        "name": "lh:audit:button-name",
+        "duration": 3.99,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837276.51,
+        "name": "lh:audit:bypass",
+        "duration": 6.03,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837282.89,
+        "name": "lh:audit:color-contrast",
+        "duration": 21.78,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837305.17,
+        "name": "lh:audit:definition-list",
+        "duration": 2.68,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837308.18,
+        "name": "lh:audit:dlitem",
+        "duration": 2.24,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837310.69,
+        "name": "lh:audit:document-title",
+        "duration": 4.09,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837315.04,
+        "name": "lh:audit:duplicate-id-aria",
+        "duration": 13.47,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837329.55,
+        "name": "lh:audit:empty-heading",
+        "duration": 8.39,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837340.55,
+        "name": "lh:audit:form-field-multiple-labels",
+        "duration": 7.75,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837348.82,
+        "name": "lh:audit:frame-title",
+        "duration": 4,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837353.4,
+        "name": "lh:audit:heading-order",
+        "duration": 6.44,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837360.16,
+        "name": "lh:audit:html-has-lang",
+        "duration": 4.57,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837365.01,
+        "name": "lh:audit:html-lang-valid",
+        "duration": 8.56,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837374.08,
+        "name": "lh:audit:html-xml-lang-mismatch",
+        "duration": 4.69,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837379.12,
+        "name": "lh:audit:identical-links-same-purpose",
+        "duration": 9.09,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837389.37,
+        "name": "lh:audit:image-alt",
+        "duration": 3.07,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837392.75,
+        "name": "lh:audit:image-redundant-alt",
+        "duration": 4.51,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837398.67,
+        "name": "lh:audit:input-button-name",
+        "duration": 6.6,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837406.25,
+        "name": "lh:audit:input-image-alt",
+        "duration": 28.54,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837435.2,
+        "name": "lh:audit:label-content-name-mismatch",
+        "duration": 3.36,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837438.87,
+        "name": "lh:audit:label",
+        "duration": 5.48,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837444.69,
+        "name": "lh:audit:landmark-one-main",
+        "duration": 7.62,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837452.82,
+        "name": "lh:audit:link-name",
+        "duration": 6.42,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837459.59,
+        "name": "lh:audit:link-in-text-block",
+        "duration": 4.08,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837464.23,
+        "name": "lh:audit:list",
+        "duration": 7.58,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837472.38,
+        "name": "lh:audit:listitem",
+        "duration": 5.67,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837478.53,
+        "name": "lh:audit:meta-refresh",
+        "duration": 6.58,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837485.94,
+        "name": "lh:audit:meta-viewport",
+        "duration": 11.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837497.79,
+        "name": "lh:audit:object-alt",
+        "duration": 7.24,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837505.62,
+        "name": "lh:audit:select-name",
+        "duration": 6.9,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837513.09,
+        "name": "lh:audit:skip-link",
+        "duration": 14.63,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837528.37,
+        "name": "lh:audit:tabindex",
+        "duration": 15.19,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837545.27,
+        "name": "lh:audit:table-duplicate-name",
+        "duration": 8.48,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837554.38,
+        "name": "lh:audit:table-fake-caption",
+        "duration": 9.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837566.6,
+        "name": "lh:audit:target-size",
+        "duration": 18.71,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837586.48,
+        "name": "lh:audit:td-has-header",
+        "duration": 9.69,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837597.03,
+        "name": "lh:audit:td-headers-attr",
+        "duration": 8.32,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837605.9,
+        "name": "lh:audit:th-has-data-cells",
+        "duration": 30.62,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837637.14,
+        "name": "lh:audit:valid-lang",
+        "duration": 12.08,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837649.79,
+        "name": "lh:audit:video-caption",
+        "duration": 62.08,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837711.92,
+        "name": "lh:audit:custom-controls-labels",
+        "duration": 0.06,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837711.99,
         "name": "lh:audit:custom-controls-roles",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187627.92,
+        "startTime": 3837712.02,
         "name": "lh:audit:focus-traps",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187627.94,
+        "startTime": 3837712.04,
         "name": "lh:audit:focusable-controls",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187627.95,
+        "startTime": 3837712.06,
         "name": "lh:audit:interactive-element-affordance",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187627.97,
+        "startTime": 3837712.08,
         "name": "lh:audit:logical-tab-order",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187627.98,
+        "startTime": 3837712.1,
         "name": "lh:audit:managed-focus",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187627.99,
+        "startTime": 3837712.12,
         "name": "lh:audit:offscreen-content-hidden",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187628.01,
+        "startTime": 3837712.14,
         "name": "lh:audit:use-landmarks",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187628.03,
+        "startTime": 3837712.17,
         "name": "lh:audit:visual-order-follows-dom",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 3187628.46,
+        "startTime": 3837712.79,
         "name": "lh:audit:autocomplete-valid",
-        "duration": 5.64,
+        "duration": 7.92,
         "entryType": "measure"
       },
       {
-        "startTime": 3187634.43,
+        "startTime": 3837721.38,
         "name": "lh:audit:presentation-role-conflict",
-        "duration": 3.94,
+        "duration": 45.84,
         "entryType": "measure"
       },
       {
-        "startTime": 3187638.69,
+        "startTime": 3837767.77,
         "name": "lh:audit:svg-img-alt",
-        "duration": 3.48,
+        "duration": 6.98,
         "entryType": "measure"
       },
       {
-        "startTime": 3187642.45,
+        "startTime": 3837775.27,
         "name": "lh:audit:doctype",
-        "duration": 1.09,
+        "duration": 1.52,
         "entryType": "measure"
       },
       {
-        "startTime": 3187644.15,
+        "startTime": 3837777.08,
         "name": "lh:audit:charset",
-        "duration": 1.9,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187646.49,
-        "name": "lh:audit:geolocation-on-start",
-        "duration": 2.39,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187649.32,
-        "name": "lh:audit:inspector-issues",
-        "duration": 1.36,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187650.89,
-        "name": "lh:audit:js-libraries",
-        "duration": 1,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187652.2,
-        "name": "lh:audit:notification-on-start",
-        "duration": 1.11,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187653.8,
-        "name": "lh:audit:paste-preventing-inputs",
-        "duration": 1.17,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187655.24,
-        "name": "lh:audit:baseline",
-        "duration": 40.11,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187695.9,
-        "name": "lh:audit:meta-description",
-        "duration": 1.94,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187698.45,
-        "name": "lh:audit:http-status-code",
-        "duration": 1.89,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187700.79,
-        "name": "lh:audit:link-text",
-        "duration": 1.64,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187702.76,
-        "name": "lh:audit:crawlable-anchors",
-        "duration": 2.42,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187705.94,
-        "name": "lh:audit:is-crawlable",
-        "duration": 2.57,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187709.21,
-        "name": "lh:audit:robots-txt",
-        "duration": 1.28,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187710.85,
-        "name": "lh:audit:hreflang",
-        "duration": 1.99,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187713.39,
-        "name": "lh:audit:canonical",
-        "duration": 2.85,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 3187716.87,
-        "name": "lh:audit:structured-data",
         "duration": 1.35,
         "entryType": "measure"
       },
       {
-        "startTime": 3187718.81,
-        "name": "lh:audit:agent-accessibility-tree",
-        "duration": 2.79,
+        "startTime": 3837778.75,
+        "name": "lh:audit:geolocation-on-start",
+        "duration": 1.15,
         "entryType": "measure"
       },
       {
-        "startTime": 3187721.98,
-        "name": "lh:audit:webmcp-registered-tools",
-        "duration": 3.9,
+        "startTime": 3837780.23,
+        "name": "lh:audit:inspector-issues",
+        "duration": 1.02,
         "entryType": "measure"
       },
       {
-        "startTime": 3187726.34,
-        "name": "lh:audit:webmcp-form-coverage",
+        "startTime": 3837781.47,
+        "name": "lh:audit:js-libraries",
+        "duration": 0.95,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837782.72,
+        "name": "lh:audit:notification-on-start",
+        "duration": 1.82,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837785.17,
+        "name": "lh:audit:paste-preventing-inputs",
+        "duration": 1.74,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837787.73,
+        "name": "lh:audit:baseline",
+        "duration": 5.05,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837793.34,
+        "name": "lh:audit:meta-description",
         "duration": 1.86,
         "entryType": "measure"
       },
       {
-        "startTime": 3187728.77,
+        "startTime": 3837795.73,
+        "name": "lh:audit:http-status-code",
+        "duration": 1.69,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837797.93,
+        "name": "lh:audit:link-text",
+        "duration": 2.23,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837800.67,
+        "name": "lh:audit:crawlable-anchors",
+        "duration": 2.09,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837803.27,
+        "name": "lh:audit:is-crawlable",
+        "duration": 1.46,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837805.03,
+        "name": "lh:audit:robots-txt",
+        "duration": 0.98,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837806.31,
+        "name": "lh:audit:hreflang",
+        "duration": 1.16,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837807.77,
+        "name": "lh:audit:canonical",
+        "duration": 1.09,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837809.09,
+        "name": "lh:audit:structured-data",
+        "duration": 0.69,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837810.1,
+        "name": "lh:audit:agent-accessibility-tree",
+        "duration": 1.74,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837812.17,
+        "name": "lh:audit:webmcp-registered-tools",
+        "duration": 0.7,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837813.09,
+        "name": "lh:audit:webmcp-form-coverage",
+        "duration": 0.72,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 3837814.13,
         "name": "lh:audit:webmcp-schema-validity",
-        "duration": 4,
+        "duration": 1.04,
         "entryType": "measure"
       },
       {
-        "startTime": 3187733.57,
+        "startTime": 3837815.51,
         "name": "lh:audit:llms-txt",
-        "duration": 5.14,
+        "duration": 1.07,
         "entryType": "measure"
       },
       {
-        "startTime": 3187739.36,
+        "startTime": 3837817.41,
         "name": "lh:audit:ard-schema",
-        "duration": 1.42,
+        "duration": 1.92,
         "entryType": "measure"
       },
       {
-        "startTime": 3187740.82,
+        "startTime": 3837819.37,
         "name": "lh:runner:generate",
-        "duration": 0.56,
+        "duration": 0.33,
         "entryType": "measure"
       }
     ],
-    "total": 35037.35999999999
+    "total": 8914.96
   },
   "i18n": {
     "rendererFormattedStrings": {},
